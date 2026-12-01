@@ -37,25 +37,31 @@ def fetch_pbp(years: list[int]) -> pd.DataFrame:
     return pd.concat(frames, ignore_index=True)
 
 
+SCHEDULES_URL = "https://github.com/nflverse/nfldata/raw/master/data/games.csv"
+
+
 def fetch_schedules(years: list[int]) -> pd.DataFrame:
     """
     Fetch game schedules and final scores (includes home/away, week, result).
 
-    Fetched one year at a time — same reasoning as fetch_pbp(): a year
-    whose schedule file isn't published yet (404) is skipped instead of
-    crashing the whole run.
+    nfl_data_py's own import_schedules() pulls from a dead mirror
+    (www.habitatring.com/games.csv), which now 404s for every year —
+    the nfl_data_py package itself is archived/deprecated upstream and
+    was never updated when nflverse moved that file. So instead of
+    going through nfl_data_py here, we read the current file straight
+    from its real home in the nflverse/nfldata repo and filter down to
+    the requested seasons ourselves.
     """
-    frames = []
-    for year in years:
-        try:
-            frames.append(nfl.import_schedules([year]))
-        except Exception as e:
-            print(f"  [skip] schedules {year}: not available yet ({e})")
+    try:
+        all_sched = pd.read_csv(SCHEDULES_URL, low_memory=False)
+    except Exception as e:
+        raise RuntimeError(f"Could not fetch schedule data from {SCHEDULES_URL}: {e}")
 
-    if not frames:
+    sched = all_sched[all_sched["season"].isin(years)].copy()
+    if sched.empty:
         raise RuntimeError("No schedule data could be fetched for any requested year.")
 
-    return pd.concat(frames, ignore_index=True)
+    return sched
 
 
 def fetch_team_stats(years: list[int]) -> pd.DataFrame:
