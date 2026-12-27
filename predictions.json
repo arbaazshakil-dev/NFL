@@ -1,4721 +1,25 @@
 {
-  "generated_at": "2026-12-24T19:55:02.053843+00:00",
+  "generated_at": "2026-12-27T18:48:50.171654+00:00",
   "games": [
-    {
-      "matchup": "Houston Texans @ Philadelphia Eagles",
-      "home_team": "Philadelphia Eagles",
-      "away_team": "Houston Texans",
-      "commence_time": "2026-12-25T01:15:00.000Z",
-      "predicted_margin": -6.7,
-      "predicted_total": 52.1,
-      "home_win_prob": 0.31,
-      "away_win_prob": 0.69,
-      "spread_line": 6.5,
-      "total_line": 35.5,
-      "sportsbook": "espnbet",
-      "value_bet": null,
-      "high_confidence": null,
-      "upset_watch": null,
-      "scoring_fades": [],
-      "injury_report": {
-        "home": [
-          {
-            "player": "Jonathan Jones",
-            "position": "CB",
-            "status": "Questionable"
-          },
-          {
-            "player": "Saquon Barkley",
-            "position": "RB",
-            "status": "Out"
-          },
-          {
-            "player": "Riq Woolen",
-            "position": "CB",
-            "status": "Out"
-          },
-          {
-            "player": "Jalen Carter",
-            "position": "DT",
-            "status": "Questionable"
-          },
-          {
-            "player": "Byron Young",
-            "position": "DT",
-            "status": "Out"
-          },
-          {
-            "player": "Kelee Ringo",
-            "position": "CB",
-            "status": "Questionable"
-          },
-          {
-            "player": "Joe Milton III",
-            "position": "QB",
-            "status": "Out"
-          },
-          {
-            "player": "Will Shipley",
-            "position": "RB",
-            "status": "Out"
-          },
-          {
-            "player": "Darius Cooper",
-            "position": "WR",
-            "status": "Out"
-          }
-        ],
-        "away": [
-          {
-            "player": "Tommy Togiai",
-            "position": "DT",
-            "status": "Out"
-          },
-          {
-            "player": "Ed Ingram",
-            "position": "G",
-            "status": "Out"
-          },
-          {
-            "player": "Henry To'oTo'o",
-            "position": "LB",
-            "status": "Out"
-          },
-          {
-            "player": "Tank Dell",
-            "position": "WR",
-            "status": "Questionable"
-          },
-          {
-            "player": "Marlin Klein",
-            "position": "TE",
-            "status": "Out"
-          }
-        ]
-      },
-      "qb_out": {
-        "Philadelphia Eagles": [
-          "Joe Milton III"
-        ]
-      },
-      "suppressed_signals": [
-        "value bet on Philadelphia Eagles (QB out: Joe Milton III)",
-        "upset watch on Philadelphia Eagles (QB out: Joe Milton III)"
-      ],
-      "player_props": [
-        {
-          "player": "C.J. Stroud",
-          "stat": "passing_yards",
-          "line": 216.5,
-          "predicted_value": 198.6,
-          "side": "under",
-          "edge": 0.08,
-          "is_value_bet": true,
-          "odds": -112,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            244.0,
-            185.0,
-            50.0,
-            282.0,
-            245.0
-          ]
-        },
-        {
-          "player": "DeVonta Smith",
-          "stat": "receptions",
-          "line": 5.5,
-          "predicted_value": 4.0,
-          "side": "under",
-          "edge": 0.228,
-          "is_value_bet": true,
-          "odds": -145,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            6.0,
-            4.0,
-            4.0,
-            4.0,
-            4.0
-          ]
-        },
-        {
-          "player": "Dalton Schultz",
-          "stat": "receptions",
-          "line": 2.5,
-          "predicted_value": 3.0,
-          "side": "over",
-          "edge": 0.074,
-          "is_value_bet": true,
-          "odds": -124,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            5.0,
-            2.0,
-            3.0,
-            2.0,
-            4.0
-          ]
-        },
-        {
-          "player": "Nico Collins",
-          "stat": "receptions",
-          "line": 4.5,
-          "predicted_value": 4.6,
-          "side": "over",
-          "edge": 0.086,
-          "is_value_bet": true,
-          "odds": 113,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            7.0,
-            3.0,
-            5.0,
-            7.0,
-            5.0
-          ]
-        },
-        {
-          "player": "Tank Dell",
-          "stat": "receptions",
-          "line": 2.5,
-          "predicted_value": 3.3,
-          "side": "over",
-          "edge": 0.159,
-          "is_value_bet": true,
-          "odds": -117,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            4.0,
-            3.0,
-            1.0,
-            2.0,
-            6.0
-          ]
-        },
-        {
-          "player": "Xavier Hutchinson",
-          "stat": "receptions",
-          "line": 3.5,
-          "predicted_value": 1.4,
-          "side": "under",
-          "edge": 0.285,
-          "is_value_bet": true,
-          "odds": -160,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            1.0,
-            2.0,
-            1.0,
-            1.0,
-            4.0
-          ]
-        },
-        {
-          "player": "Dallas Goedert",
-          "stat": "receptions",
-          "line": 3.5,
-          "predicted_value": 3.8,
-          "side": "over",
-          "edge": 0.146,
-          "is_value_bet": true,
-          "odds": 126,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            4.0,
-            4.0,
-            4.0,
-            7.0,
-            2.0
-          ]
-        },
-        {
-          "player": "Tank Bigsby",
-          "stat": "receptions",
-          "line": 2.5,
-          "predicted_value": 1.1,
-          "side": "under",
-          "edge": 0.151,
-          "is_value_bet": true,
-          "odds": -191,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            1.0,
-            0.0,
-            1.0,
-            0.0,
-            1.0
-          ]
-        },
-        {
-          "player": "Elijah Moore",
-          "stat": "receptions",
-          "line": 1.5,
-          "predicted_value": 3.5,
-          "side": "over",
-          "edge": 0.504,
-          "is_value_bet": true,
-          "odds": 165,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            3.0,
-            2.0,
-            2.0,
-            1.0,
-            3.0
-          ]
-        },
-        {
-          "player": "DeVonta Smith",
-          "stat": "receiving_yards",
-          "line": 55.5,
-          "predicted_value": 47.4,
-          "side": "under",
-          "edge": 0.126,
-          "is_value_bet": true,
-          "odds": -110,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            120.0,
-            55.0,
-            21.0,
-            45.0,
-            69.0
-          ]
-        },
-        {
-          "player": "Dalton Schultz",
-          "stat": "receiving_yards",
-          "line": 23.5,
-          "predicted_value": 31.1,
-          "side": "over",
-          "edge": 0.113,
-          "is_value_bet": true,
-          "odds": -112,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            45.0,
-            21.0,
-            29.0,
-            23.0,
-            63.0
-          ]
-        },
-        {
-          "player": "Nico Collins",
-          "stat": "receiving_yards",
-          "line": 49.5,
-          "predicted_value": 56.3,
-          "side": "over",
-          "edge": 0.098,
-          "is_value_bet": true,
-          "odds": -114,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            60.0,
-            59.0,
-            38.0,
-            122.0,
-            81.0
-          ]
-        },
-        {
-          "player": "Tank Dell",
-          "stat": "receiving_yards",
-          "line": 30.5,
-          "predicted_value": 41.6,
-          "side": "over",
-          "edge": 0.165,
-          "is_value_bet": true,
-          "odds": -112,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            54.0,
-            72.0,
-            23.0,
-            26.0,
-            98.0
-          ]
-        },
-        {
-          "player": "Xavier Hutchinson",
-          "stat": "receiving_yards",
-          "line": 31.5,
-          "predicted_value": 16.4,
-          "side": "under",
-          "edge": 0.213,
-          "is_value_bet": true,
-          "odds": -115,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            8.0,
-            21.0,
-            5.0,
-            34.0,
-            52.0
-          ]
-        },
-        {
-          "player": "Dallas Goedert",
-          "stat": "receiving_yards",
-          "line": 26.5,
-          "predicted_value": 44.0,
-          "side": "over",
-          "edge": 0.252,
-          "is_value_bet": true,
-          "odds": -110,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            55.0,
-            47.0,
-            56.0,
-            85.0,
-            27.0
-          ]
-        },
-        {
-          "player": "Tank Bigsby",
-          "stat": "receiving_yards",
-          "line": 9.5,
-          "predicted_value": 10.0,
-          "side": "over",
-          "edge": 0.003,
-          "is_value_bet": false,
-          "odds": -114,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            7.0,
-            0.0,
-            1.0,
-            0.0,
-            3.0
-          ]
-        },
-        {
-          "player": "Elijah Moore",
-          "stat": "receiving_yards",
-          "line": 7.5,
-          "predicted_value": 40.3,
-          "side": "over",
-          "edge": 0.381,
-          "is_value_bet": true,
-          "odds": -119,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            34.0,
-            -1.0,
-            21.0,
-            1.0,
-            36.0
-          ]
-        },
-        {
-          "player": "C.J. Stroud",
-          "stat": "rushing_yards",
-          "line": 12.5,
-          "predicted_value": 18.5,
-          "side": "over",
-          "edge": 0.08,
-          "is_value_bet": true,
-          "odds": -113,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            23.0,
-            7.0,
-            0.0,
-            42.0,
-            42.0
-          ]
-        },
-        {
-          "player": "Tank Bigsby",
-          "stat": "rushing_yards",
-          "line": 55.5,
-          "predicted_value": 46.7,
-          "side": "under",
-          "edge": 0.116,
-          "is_value_bet": true,
-          "odds": -114,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            55.0,
-            42.0,
-            50.0,
-            33.0,
-            39.0
-          ]
-        },
-        {
-          "player": "AJ Dillon",
-          "stat": "rushing_yards",
-          "line": 16.5,
-          "predicted_value": 47.4,
-          "side": "over",
-          "edge": 0.37,
-          "is_value_bet": true,
-          "odds": -107,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            43.0,
-            73.0,
-            53.0,
-            12.0,
-            27.0
-          ]
-        }
-      ]
-    },
-    {
-      "matchup": "Green Bay Packers @ Chicago Bears",
-      "home_team": "Chicago Bears",
-      "away_team": "Green Bay Packers",
-      "commence_time": "2026-12-25T18:00:00.000Z",
-      "predicted_margin": 9.3,
-      "predicted_total": 45.6,
-      "home_win_prob": 0.755,
-      "away_win_prob": 0.245,
-      "spread_line": -3.0,
-      "total_line": 48.5,
-      "sportsbook": "espnbet",
-      "value_bet": {
-        "side": "Chicago Bears",
-        "edge": 0.141,
-        "odds": -175
-      },
-      "high_confidence": {
-        "side": "Chicago Bears",
-        "prob": 0.755
-      },
-      "upset_watch": null,
-      "scoring_fades": [],
-      "injury_report": {
-        "home": [],
-        "away": []
-      },
-      "qb_out": {},
-      "suppressed_signals": [],
-      "player_props": [
-        {
-          "player": "Jordan Love",
-          "stat": "passing_yards",
-          "line": 268.5,
-          "predicted_value": 166.2,
-          "side": "under",
-          "edge": 0.373,
-          "is_value_bet": true,
-          "odds": -113,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            229.0,
-            182.0,
-            185.0,
-            69.0,
-            212.0
-          ]
-        },
-        {
-          "player": "Caleb Williams",
-          "stat": "passing_yards",
-          "line": 237.5,
-          "predicted_value": 213.0,
-          "side": "under",
-          "edge": 0.111,
-          "is_value_bet": true,
-          "odds": -111,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            134.0,
-            191.0,
-            334.0,
-            122.0,
-            148.0
-          ]
-        },
-        {
-          "player": "Josh Jacobs",
-          "stat": "receptions",
-          "line": 2.5,
-          "predicted_value": 1.6,
-          "side": "under",
-          "edge": 0.27,
-          "is_value_bet": true,
-          "odds": 133,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            4.0,
-            4.0,
-            0.0,
-            1.0,
-            3.0
-          ]
-        },
-        {
-          "player": "Christian Watson",
-          "stat": "receptions",
-          "line": 4.5,
-          "predicted_value": 2.4,
-          "side": "under",
-          "edge": 0.419,
-          "is_value_bet": true,
-          "odds": 112,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            2.0,
-            4.0,
-            3.0,
-            0.0,
-            0.0
-          ]
-        },
-        {
-          "player": "D'Andre Swift",
-          "stat": "receptions",
-          "line": 2.5,
-          "predicted_value": 2.1,
-          "side": "under",
-          "edge": 0.055,
-          "is_value_bet": true,
-          "odds": -125,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            1.0,
-            1.0,
-            3.0,
-            4.0,
-            0.0
-          ]
-        },
-        {
-          "player": "Kalif Raymond",
-          "stat": "receptions",
-          "line": 2.5,
-          "predicted_value": 1.2,
-          "side": "under",
-          "edge": 0.296,
-          "is_value_bet": true,
-          "odds": 105,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            1.0,
-            2.0,
-            0.0,
-            1.0,
-            3.0
-          ]
-        },
-        {
-          "player": "Rome Odunze",
-          "stat": "receptions",
-          "line": 3.5,
-          "predicted_value": 3.2,
-          "side": "under",
-          "edge": 0.129,
-          "is_value_bet": true,
-          "odds": 120,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            4.0,
-            2.0,
-            4.0,
-            1.0,
-            2.0
-          ]
-        },
-        {
-          "player": "Jonnu Smith",
-          "stat": "receptions",
-          "line": 1.5,
-          "predicted_value": 5.2,
-          "side": "over",
-          "edge": 0.411,
-          "is_value_bet": true,
-          "odds": -149,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            3.0,
-            9.0,
-            6.0,
-            3.0,
-            9.0
-          ]
-        },
-        {
-          "player": "Chris Brooks",
-          "stat": "receptions",
-          "line": 1.5,
-          "predicted_value": 0.7,
-          "side": "under",
-          "edge": 0.195,
-          "is_value_bet": true,
-          "odds": 100,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            0.0,
-            0.0,
-            0.0
-          ]
-        },
-        {
-          "player": "Josh Jacobs",
-          "stat": "receiving_yards",
-          "line": 19.5,
-          "predicted_value": 14.4,
-          "side": "under",
-          "edge": 0.088,
-          "is_value_bet": true,
-          "odds": -107,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            42.0,
-            38.0,
-            0.0,
-            2.0,
-            40.0
-          ]
-        },
-        {
-          "player": "Christian Watson",
-          "stat": "receiving_yards",
-          "line": 72.5,
-          "predicted_value": 38.3,
-          "side": "under",
-          "edge": 0.4,
-          "is_value_bet": true,
-          "odds": -114,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            67.0,
-            114.0,
-            56.0,
-            0.0,
-            0.0
-          ]
-        },
-        {
-          "player": "D'Andre Swift",
-          "stat": "receiving_yards",
-          "line": 15.5,
-          "predicted_value": 20.0,
-          "side": "over",
-          "edge": 0.059,
-          "is_value_bet": true,
-          "odds": -116,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            2.0,
-            10.0,
-            33.0,
-            28.0,
-            0.0
-          ]
-        },
-        {
-          "player": "Kalif Raymond",
-          "stat": "receiving_yards",
-          "line": 22.5,
-          "predicted_value": 12.9,
-          "side": "under",
-          "edge": 0.142,
-          "is_value_bet": true,
-          "odds": -112,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            12.0,
-            30.0,
-            0.0,
-            11.0,
-            37.0
-          ]
-        },
-        {
-          "player": "Rome Odunze",
-          "stat": "receiving_yards",
-          "line": 60.5,
-          "predicted_value": 39.0,
-          "side": "under",
-          "edge": 0.299,
-          "is_value_bet": true,
-          "odds": -110,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            42.0,
-            39.0,
-            77.0,
-            15.0,
-            18.0
-          ]
-        },
-        {
-          "player": "Jonnu Smith",
-          "stat": "receiving_yards",
-          "line": 16.5,
-          "predicted_value": 54.7,
-          "side": "over",
-          "edge": 0.432,
-          "is_value_bet": true,
-          "odds": -110,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            44.0,
-            48.0,
-            62.0,
-            26.0,
-            56.0
-          ]
-        },
-        {
-          "player": "Chris Brooks",
-          "stat": "receiving_yards",
-          "line": 9.5,
-          "predicted_value": 5.7,
-          "side": "under",
-          "edge": 0.063,
-          "is_value_bet": true,
-          "odds": -109,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            0.0,
-            0.0,
-            0.0
-          ]
-        },
-        {
-          "player": "Josh Jacobs",
-          "stat": "rushing_yards",
-          "line": 56.5,
-          "predicted_value": 63.9,
-          "side": "over",
-          "edge": 0.104,
-          "is_value_bet": true,
-          "odds": -111,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            94.0,
-            69.0,
-            69.0,
-            44.0,
-            81.0
-          ]
-        },
-        {
-          "player": "Caleb Williams",
-          "stat": "rushing_yards",
-          "line": 21.5,
-          "predicted_value": 18.7,
-          "side": "under",
-          "edge": 0.036,
-          "is_value_bet": false,
-          "odds": -113,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            27.0,
-            3.0,
-            34.0,
-            37.0,
-            10.0
-          ]
-        },
-        {
-          "player": "D'Andre Swift",
-          "stat": "rushing_yards",
-          "line": 48.5,
-          "predicted_value": 43.1,
-          "side": "under",
-          "edge": 0.075,
-          "is_value_bet": true,
-          "odds": -112,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            38.0,
-            79.0,
-            20.0,
-            53.0,
-            65.0
-          ]
-        },
-        {
-          "player": "Jordan Love",
-          "stat": "rushing_yards",
-          "line": 5.5,
-          "predicted_value": 10.8,
-          "side": "over",
-          "edge": 0.074,
-          "is_value_bet": true,
-          "odds": -112,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            4.0,
-            2.0,
-            6.0,
-            0.0,
-            10.0
-          ]
-        },
-        {
-          "player": "Chris Brooks",
-          "stat": "rushing_yards",
-          "line": 6.5,
-          "predicted_value": 38.7,
-          "side": "over",
-          "edge": 0.359,
-          "is_value_bet": true,
-          "odds": -117,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            66.0,
-            28.0,
-            12.0
-          ]
-        }
-      ]
-    },
-    {
-      "matchup": "Buffalo Bills @ Denver Broncos",
-      "home_team": "Denver Broncos",
-      "away_team": "Buffalo Bills",
-      "commence_time": "2026-12-25T21:30:00.000Z",
-      "predicted_margin": -7.7,
-      "predicted_total": 44.5,
-      "home_win_prob": 0.283,
-      "away_win_prob": 0.717,
-      "spread_line": 3.0,
-      "total_line": 53.5,
-      "sportsbook": "espnbet",
-      "value_bet": null,
-      "high_confidence": null,
-      "upset_watch": null,
-      "scoring_fades": [],
-      "injury_report": {
-        "home": [],
-        "away": []
-      },
-      "qb_out": {},
-      "suppressed_signals": [],
-      "player_props": [
-        {
-          "player": "Josh Allen",
-          "stat": "passing_yards",
-          "line": 241.5,
-          "predicted_value": 216.5,
-          "side": "under",
-          "edge": 0.111,
-          "is_value_bet": true,
-          "odds": -112,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            154.0,
-            182.0,
-            272.0,
-            127.0,
-            237.0
-          ]
-        },
-        {
-          "player": "Bo Nix",
-          "stat": "passing_yards",
-          "line": 233.5,
-          "predicted_value": 246.9,
-          "side": "over",
-          "edge": 0.058,
-          "is_value_bet": true,
-          "odds": -113,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            130.0,
-            263.0,
-            219.0,
-            321.0,
-            144.0
-          ]
-        },
-        {
-          "player": "Dalton Kincaid",
-          "stat": "receptions",
-          "line": 3.5,
-          "predicted_value": 2.7,
-          "side": "under",
-          "edge": 0.09,
-          "is_value_bet": true,
-          "odds": -149,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            4.0,
-            2.0,
-            3.0,
-            1.0,
-            2.0
-          ]
-        },
-        {
-          "player": "DJ Moore",
-          "stat": "receptions",
-          "line": 4.5,
-          "predicted_value": 6.1,
-          "side": "over",
-          "edge": 0.351,
-          "is_value_bet": true,
-          "odds": 111,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            6.0,
-            4.0,
-            3.0,
-            9.0,
-            4.0
-          ]
-        },
-        {
-          "player": "James Cook",
-          "stat": "receptions",
-          "line": 1.5,
-          "predicted_value": 1.2,
-          "side": "under",
-          "edge": 0.019,
-          "is_value_bet": false,
-          "odds": -132,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            0.0,
-            0.0,
-            0.0,
-            3.0,
-            3.0
-          ]
-        },
-        {
-          "player": "Keon Coleman",
-          "stat": "receptions",
-          "line": 1.5,
-          "predicted_value": 2.4,
-          "side": "over",
-          "edge": 0.168,
-          "is_value_bet": true,
-          "odds": -122,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            3.0,
-            2.0,
-            1.0,
-            1.0,
-            1.0
-          ]
-        },
-        {
-          "player": "Khalil Shakir",
-          "stat": "receptions",
-          "line": 4.5,
-          "predicted_value": 3.9,
-          "side": "under",
-          "edge": 0.127,
-          "is_value_bet": true,
-          "odds": -110,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            2.0,
-            3.0,
-            6.0,
-            6.0,
-            6.0
-          ]
-        },
-        {
-          "player": "Courtland Sutton",
-          "stat": "receptions",
-          "line": 2.5,
-          "predicted_value": 4.8,
-          "side": "over",
-          "edge": 0.489,
-          "is_value_bet": true,
-          "odds": 137,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            3.0,
-            5.0,
-            5.0,
-            5.0,
-            5.0
-          ]
-        },
-        {
-          "player": "Evan Engram",
-          "stat": "receptions",
-          "line": 1.5,
-          "predicted_value": 4.9,
-          "side": "over",
-          "edge": 0.409,
-          "is_value_bet": true,
-          "odds": -143,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            5.0,
-            6.0,
-            5.0,
-            7.0,
-            4.0
-          ]
-        },
-        {
-          "player": "Jaylen Waddle",
-          "stat": "receptions",
-          "line": 3.5,
-          "predicted_value": 3.9,
-          "side": "over",
-          "edge": 0.079,
-          "is_value_bet": true,
-          "odds": -112,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            8.0,
-            4.0,
-            9.0,
-            0.0,
-            4.0
-          ]
-        },
-        {
-          "player": "Ty Johnson",
-          "stat": "receptions",
-          "line": 1.5,
-          "predicted_value": 1.3,
-          "side": "under",
-          "edge": 0.156,
-          "is_value_bet": true,
-          "odds": 141,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            1.0,
-            1.0,
-            2.0,
-            1.0,
-            1.0
-          ]
-        },
-        {
-          "player": "Dawson Knox",
-          "stat": "receptions",
-          "line": 1.5,
-          "predicted_value": 1.8,
-          "side": "over",
-          "edge": 0.114,
-          "is_value_bet": true,
-          "odds": 109,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            2.0,
-            1.0,
-            2.0,
-            1.0,
-            1.0
-          ]
-        },
-        {
-          "player": "Adam Trautman",
-          "stat": "receptions",
-          "line": 1.5,
-          "predicted_value": 1.4,
-          "side": "over",
-          "edge": 0.1,
-          "is_value_bet": true,
-          "odds": 146,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            0.0,
-            2.0,
-            1.0,
-            1.0,
-            1.0
-          ]
-        },
-        {
-          "player": "Troy Franklin",
-          "stat": "receptions",
-          "line": 0.5,
-          "predicted_value": 2.2,
-          "side": "over",
-          "edge": 0.176,
-          "is_value_bet": true,
-          "odds": -215,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            2.0,
-            2.0,
-            1.0,
-            2.0,
-            2.0
-          ]
-        },
-        {
-          "player": "Dalton Kincaid",
-          "stat": "receiving_yards",
-          "line": 39.5,
-          "predicted_value": 29.4,
-          "side": "under",
-          "edge": 0.155,
-          "is_value_bet": true,
-          "odds": -110,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            15.0,
-            24.0,
-            47.0,
-            11.0,
-            13.0
-          ]
-        },
-        {
-          "player": "DJ Moore",
-          "stat": "receiving_yards",
-          "line": 56.5,
-          "predicted_value": 74.3,
-          "side": "over",
-          "edge": 0.256,
-          "is_value_bet": true,
-          "odds": -110,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            68.0,
-            52.0,
-            18.0,
-            159.0,
-            64.0
-          ]
-        },
-        {
-          "player": "James Cook",
-          "stat": "receiving_yards",
-          "line": 8.5,
-          "predicted_value": 10.7,
-          "side": "over",
-          "edge": 0.03,
-          "is_value_bet": false,
-          "odds": -114,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            0.0,
-            0.0,
-            0.0,
-            15.0,
-            49.0
-          ]
-        },
-        {
-          "player": "Keon Coleman",
-          "stat": "receiving_yards",
-          "line": 17.5,
-          "predicted_value": 25.8,
-          "side": "over",
-          "edge": 0.133,
-          "is_value_bet": true,
-          "odds": -108,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            27.0,
-            31.0,
-            5.0,
-            5.0,
-            12.0
-          ]
-        },
-        {
-          "player": "Khalil Shakir",
-          "stat": "receiving_yards",
-          "line": 54.5,
-          "predicted_value": 45.0,
-          "side": "under",
-          "edge": 0.137,
-          "is_value_bet": true,
-          "odds": -114,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            22.0,
-            25.0,
-            61.0,
-            67.0,
-            46.0
-          ]
-        },
-        {
-          "player": "Courtland Sutton",
-          "stat": "receiving_yards",
-          "line": 20.5,
-          "predicted_value": 62.0,
-          "side": "over",
-          "edge": 0.447,
-          "is_value_bet": true,
-          "odds": -110,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            32.0,
-            50.0,
-            55.0,
-            98.0,
-            75.0
-          ]
-        },
-        {
-          "player": "Evan Engram",
-          "stat": "receiving_yards",
-          "line": 14.5,
-          "predicted_value": 47.6,
-          "side": "over",
-          "edge": 0.386,
-          "is_value_bet": true,
-          "odds": -117,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            45.0,
-            40.0,
-            28.0,
-            41.0,
-            33.0
-          ]
-        },
-        {
-          "player": "Jaylen Waddle",
-          "stat": "receiving_yards",
-          "line": 38.5,
-          "predicted_value": 52.9,
-          "side": "over",
-          "edge": 0.21,
-          "is_value_bet": true,
-          "odds": -111,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            144.0,
-            53.0,
-            99.0,
-            0.0,
-            44.0
-          ]
-        },
-        {
-          "player": "Ty Johnson",
-          "stat": "receiving_yards",
-          "line": 14.5,
-          "predicted_value": 11.2,
-          "side": "under",
-          "edge": 0.053,
-          "is_value_bet": true,
-          "odds": -111,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            9.0,
-            0.0,
-            26.0,
-            8.0,
-            0.0
-          ]
-        },
-        {
-          "player": "Dawson Knox",
-          "stat": "receiving_yards",
-          "line": 9.5,
-          "predicted_value": 19.1,
-          "side": "over",
-          "edge": 0.147,
-          "is_value_bet": true,
-          "odds": -110,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            22.0,
-            4.0,
-            38.0,
-            0.0,
-            7.0
-          ]
-        },
-        {
-          "player": "Adam Trautman",
-          "stat": "receiving_yards",
-          "line": 8.5,
-          "predicted_value": 13.3,
-          "side": "over",
-          "edge": 0.078,
-          "is_value_bet": true,
-          "odds": -110,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            0.0,
-            20.0,
-            5.0,
-            5.0,
-            2.0
-          ]
-        },
-        {
-          "player": "Troy Franklin",
-          "stat": "receiving_yards",
-          "line": 7.5,
-          "predicted_value": 21.1,
-          "side": "over",
-          "edge": 0.209,
-          "is_value_bet": true,
-          "odds": -107,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            9.0,
-            25.0,
-            -1.0,
-            12.0,
-            54.0
-          ]
-        },
-        {
-          "player": "James Cook",
-          "stat": "rushing_yards",
-          "line": 92.5,
-          "predicted_value": 67.4,
-          "side": "under",
-          "edge": 0.306,
-          "is_value_bet": true,
-          "odds": -114,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            53.0,
-            28.0,
-            120.0,
-            67.0,
-            85.0
-          ]
-        },
-        {
-          "player": "Josh Allen",
-          "stat": "rushing_yards",
-          "line": 45.5,
-          "predicted_value": 37.2,
-          "side": "under",
-          "edge": 0.107,
-          "is_value_bet": true,
-          "odds": -115,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            30.0,
-            17.0,
-            46.0,
-            20.0,
-            39.0
-          ]
-        },
-        {
-          "player": "Bo Nix",
-          "stat": "rushing_yards",
-          "line": 9.5,
-          "predicted_value": 26.1,
-          "side": "over",
-          "edge": 0.234,
-          "is_value_bet": true,
-          "odds": -105,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            23.0,
-            25.0,
-            31.0,
-            47.0,
-            43.0
-          ]
-        },
-        {
-          "player": "Ty Johnson",
-          "stat": "rushing_yards",
-          "line": 2.5,
-          "predicted_value": 26.4,
-          "side": "over",
-          "edge": 0.288,
-          "is_value_bet": true,
-          "odds": -117,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            16.0,
-            13.0,
-            44.0,
-            31.0,
-            19.0
-          ]
-        },
-        {
-          "player": "Ray Davis",
-          "stat": "rushing_yards",
-          "line": 2.5,
-          "predicted_value": 26.7,
-          "side": "over",
-          "edge": 0.318,
-          "is_value_bet": true,
-          "odds": -104,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            9.0,
-            64.0,
-            3.0,
-            29.0,
-            4.0
-          ]
-        }
-      ]
-    },
-    {
-      "matchup": "Los Angeles Rams @ Seattle Seahawks",
-      "home_team": "Seattle Seahawks",
-      "away_team": "Los Angeles Rams",
-      "commence_time": "2026-12-26T01:15:00.000Z",
-      "predicted_margin": -7.9,
-      "predicted_total": 41.8,
-      "home_win_prob": 0.277,
-      "away_win_prob": 0.723,
-      "spread_line": -3.5,
-      "total_line": 39.5,
-      "sportsbook": "espnbet",
-      "value_bet": null,
-      "high_confidence": null,
-      "upset_watch": {
-        "underdog": "Los Angeles Rams",
-        "odds": 160,
-        "model_prob": 0.723,
-        "market_prob": 0.37,
-        "favorite": "Seattle Seahawks",
-        "underdog_recent_scores": [
-          34.0,
-          26.0,
-          10.0,
-          12.0,
-          30.0
-        ],
-        "favorite_recent_scores": [
-          21.0,
-          17.0,
-          36.0,
-          38.0,
-          25.0
-        ]
-      },
-      "scoring_fades": [],
-      "injury_report": {
-        "home": [],
-        "away": []
-      },
-      "qb_out": {},
-      "suppressed_signals": [],
-      "player_props": [
-        {
-          "player": "Sam Darnold",
-          "stat": "passing_yards",
-          "line": 214.5,
-          "predicted_value": 259.4,
-          "side": "over",
-          "edge": 0.196,
-          "is_value_bet": true,
-          "odds": -111,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            231.0,
-            246.0,
-            377.0,
-            166.0,
-            245.0
-          ]
-        },
-        {
-          "player": "Matthew Stafford",
-          "stat": "passing_yards",
-          "line": 195.5,
-          "predicted_value": 184.6,
-          "side": "under",
-          "edge": 0.047,
-          "is_value_bet": true,
-          "odds": -113,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            160.0,
-            110.0,
-            189.0,
-            209.0,
-            324.0
-          ]
-        },
-        {
-          "player": "Cooper Kupp",
-          "stat": "receptions",
-          "line": 2.5,
-          "predicted_value": 2.3,
-          "side": "over",
-          "edge": 0.036,
-          "is_value_bet": false,
-          "odds": 124,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            0.0,
-            3.0,
-            1.0,
-            1.0,
-            5.0
-          ]
-        },
-        {
-          "player": "Jaxon Smith-Njigba",
-          "stat": "receptions",
-          "line": 6.5,
-          "predicted_value": 5.2,
-          "side": "under",
-          "edge": 0.283,
-          "is_value_bet": true,
-          "odds": 102,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            5.0,
-            10.0,
-            8.0,
-            3.0,
-            4.0
-          ]
-        },
-        {
-          "player": "Rashid Shaheed",
-          "stat": "receptions",
-          "line": 1.5,
-          "predicted_value": 4.0,
-          "side": "over",
-          "edge": 0.372,
-          "is_value_bet": true,
-          "odds": -132,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            4.0,
-            0.0,
-            8.0,
-            4.0,
-            1.0
-          ]
-        },
-        {
-          "player": "Blake Corum",
-          "stat": "receptions",
-          "line": 1.5,
-          "predicted_value": 0.9,
-          "side": "under",
-          "edge": 0.139,
-          "is_value_bet": true,
-          "odds": -106,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            0.0,
-            2.0,
-            0.0,
-            0.0,
-            1.0
-          ]
-        },
-        {
-          "player": "Kyren Williams",
-          "stat": "receptions",
-          "line": 2.5,
-          "predicted_value": 1.9,
-          "side": "under",
-          "edge": 0.11,
-          "is_value_bet": true,
-          "odds": -124,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            2.0,
-            1.0,
-            3.0,
-            3.0,
-            1.0
-          ]
-        },
-        {
-          "player": "Colby Parkinson",
-          "stat": "receptions",
-          "line": 3.5,
-          "predicted_value": 1.5,
-          "side": "under",
-          "edge": 0.42,
-          "is_value_bet": true,
-          "odds": 114,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            0.0,
-            0.0,
-            1.0,
-            2.0,
-            2.0
-          ]
-        },
-        {
-          "player": "Tyler Higbee",
-          "stat": "receptions",
-          "line": 2.5,
-          "predicted_value": 2.5,
-          "side": "under",
-          "edge": 0.052,
-          "is_value_bet": true,
-          "odds": 111,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            1.0,
-            2.0,
-            5.0,
-            5.0,
-            7.0
-          ]
-        },
-        {
-          "player": "Tutu Atwell",
-          "stat": "receptions",
-          "line": 0.5,
-          "predicted_value": 2.4,
-          "side": "over",
-          "edge": 0.246,
-          "is_value_bet": true,
-          "odds": -169,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            3.0,
-            1.0,
-            1.0,
-            5.0,
-            1.0
-          ]
-        },
-        {
-          "player": "Xavier Smith",
-          "stat": "receptions",
-          "line": 0.5,
-          "predicted_value": 1.2,
-          "side": "over",
-          "edge": 0.09,
-          "is_value_bet": true,
-          "odds": -137,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            2.0,
-            0.0,
-            0.0
-          ]
-        },
-        {
-          "player": "Cooper Kupp",
-          "stat": "receiving_yards",
-          "line": 19.5,
-          "predicted_value": 29.5,
-          "side": "over",
-          "edge": 0.142,
-          "is_value_bet": true,
-          "odds": -115,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            0.0,
-            24.0,
-            29.0,
-            29.0,
-            61.0
-          ]
-        },
-        {
-          "player": "Jaxon Smith-Njigba",
-          "stat": "receiving_yards",
-          "line": 95.5,
-          "predicted_value": 66.3,
-          "side": "under",
-          "edge": 0.368,
-          "is_value_bet": true,
-          "odds": -112,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            82.0,
-            83.0,
-            95.0,
-            32.0,
-            9.0
-          ]
-        },
-        {
-          "player": "Rashid Shaheed",
-          "stat": "receiving_yards",
-          "line": 17.5,
-          "predicted_value": 59.5,
-          "side": "over",
-          "edge": 0.454,
-          "is_value_bet": true,
-          "odds": -108,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            96.0,
-            0.0,
-            83.0,
-            86.0,
-            11.0
-          ]
-        },
-        {
-          "player": "Blake Corum",
-          "stat": "receiving_yards",
-          "line": 11.5,
-          "predicted_value": 6.9,
-          "side": "under",
-          "edge": 0.059,
-          "is_value_bet": true,
-          "odds": -117,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            0.0,
-            15.0,
-            0.0,
-            0.0,
-            12.0
-          ]
-        },
-        {
-          "player": "Kyren Williams",
-          "stat": "receiving_yards",
-          "line": 14.5,
-          "predicted_value": 13.9,
-          "side": "under",
-          "edge": 0.015,
-          "is_value_bet": false,
-          "odds": -109,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            4.0,
-            7.0,
-            16.0,
-            16.0,
-            -1.0
-          ]
-        },
-        {
-          "player": "Colby Parkinson",
-          "stat": "receiving_yards",
-          "line": 31.5,
-          "predicted_value": 11.5,
-          "side": "under",
-          "edge": 0.283,
-          "is_value_bet": true,
-          "odds": -109,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            0.0,
-            0.0,
-            6.0,
-            13.0,
-            9.0
-          ]
-        },
-        {
-          "player": "Tyler Higbee",
-          "stat": "receiving_yards",
-          "line": 25.5,
-          "predicted_value": 23.5,
-          "side": "under",
-          "edge": 0.034,
-          "is_value_bet": false,
-          "odds": -110,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            11.0,
-            9.0,
-            46.0,
-            58.0,
-            54.0
-          ]
-        },
-        {
-          "player": "Tutu Atwell",
-          "stat": "receiving_yards",
-          "line": 8.5,
-          "predicted_value": 23.1,
-          "side": "over",
-          "edge": 0.207,
-          "is_value_bet": true,
-          "odds": -114,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            45.0,
-            6.0,
-            12.0,
-            37.0,
-            18.0
-          ]
-        },
-        {
-          "player": "Xavier Smith",
-          "stat": "receiving_yards",
-          "line": 2.5,
-          "predicted_value": 9.6,
-          "side": "over",
-          "edge": 0.103,
-          "is_value_bet": true,
-          "odds": -114,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            6.0,
-            0.0,
-            0.0
-          ]
-        },
-        {
-          "player": "Blake Corum",
-          "stat": "rushing_yards",
-          "line": 73.5,
-          "predicted_value": 22.2,
-          "side": "under",
-          "edge": 0.459,
-          "is_value_bet": true,
-          "odds": -114,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            34.0,
-            5.0,
-            14.0,
-            -4.0,
-            10.0
-          ]
-        },
-        {
-          "player": "Kyren Williams",
-          "stat": "rushing_yards",
-          "line": 20.5,
-          "predicted_value": 79.1,
-          "side": "over",
-          "edge": 0.488,
-          "is_value_bet": true,
-          "odds": -108,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            108.0,
-            122.0,
-            56.0,
-            76.0,
-            106.0
-          ]
-        },
-        {
-          "player": "Matthew Stafford",
-          "stat": "rushing_yards",
-          "line": 0.5,
-          "predicted_value": 12.4,
-          "side": "over",
-          "edge": 0.226,
-          "is_value_bet": true,
-          "odds": 117,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            18.0,
-            -4.0,
-            16.0,
-            -1.0,
-            5.0
-          ]
-        },
-        {
-          "player": "Sam Darnold",
-          "stat": "rushing_yards",
-          "line": 5.5,
-          "predicted_value": 12.2,
-          "side": "over",
-          "edge": 0.101,
-          "is_value_bet": true,
-          "odds": -108,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            0.0,
-            11.0,
-            -3.0,
-            10.0,
-            19.0
-          ]
-        }
-      ]
-    },
-    {
-      "matchup": "Cincinnati Bengals @ Indianapolis Colts",
-      "home_team": "Indianapolis Colts",
-      "away_team": "Cincinnati Bengals",
-      "commence_time": "2026-12-26T21:30:00.000Z",
-      "predicted_margin": -2.7,
-      "predicted_total": 47.4,
-      "home_win_prob": 0.422,
-      "away_win_prob": 0.578,
-      "spread_line": 7.5,
-      "total_line": 53.5,
-      "sportsbook": "espnbet",
-      "value_bet": {
-        "side": "Indianapolis Colts",
-        "edge": 0.184,
-        "odds": 300
-      },
-      "high_confidence": null,
-      "upset_watch": {
-        "underdog": "Indianapolis Colts",
-        "odds": 300,
-        "model_prob": 0.422,
-        "market_prob": 0.238,
-        "favorite": "Cincinnati Bengals",
-        "underdog_recent_scores": [
-          24.0,
-          3.0,
-          30.0,
-          27.0,
-          14.0
-        ],
-        "favorite_recent_scores": [
-          20.0,
-          19.0,
-          10.0,
-          30.0,
-          20.0
-        ]
-      },
-      "scoring_fades": [
-        {
-          "team": "Indianapolis Colts",
-          "implied_total": 23.0,
-          "recent_avg": 19.6,
-          "games_used": 5
-        },
-        {
-          "team": "Cincinnati Bengals",
-          "implied_total": 30.5,
-          "recent_avg": 19.8,
-          "games_used": 5
-        }
-      ],
-      "injury_report": {
-        "home": [],
-        "away": []
-      },
-      "qb_out": {},
-      "suppressed_signals": [],
-      "player_props": [
-        {
-          "player": "Anthony Richardson",
-          "stat": "passing_yards",
-          "line": 199.5,
-          "predicted_value": 195.3,
-          "side": "under",
-          "edge": 0.009,
-          "is_value_bet": false,
-          "odds": -120,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            272.0,
-            172.0,
-            109.0,
-            172.0,
-            131.0
-          ]
-        },
-        {
-          "player": "Joe Burrow",
-          "stat": "passing_yards",
-          "line": 299.5,
-          "predicted_value": 267.7,
-          "side": "under",
-          "edge": 0.14,
-          "is_value_bet": true,
-          "odds": -115,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            369.0,
-            271.0,
-            252.0,
-            412.0,
-            277.0
-          ]
-        },
-        {
-          "player": "Anthony Richardson",
-          "stat": "rushing_yards",
-          "line": 49.5,
-          "predicted_value": 42.0,
-          "side": "under",
-          "edge": 0.084,
-          "is_value_bet": true,
-          "odds": -125,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            32.0,
-            61.0,
-            48.0,
-            46.0,
-            70.0
-          ]
-        },
-        {
-          "player": "Joe Burrow",
-          "stat": "rushing_yards",
-          "line": 7.5,
-          "predicted_value": 11.3,
-          "side": "over",
-          "edge": 0.043,
-          "is_value_bet": true,
-          "odds": -120,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            -2.0,
-            0.0,
-            19.0,
-            25.0,
-            -1.0
-          ]
-        },
-        {
-          "player": "Jonathan Taylor",
-          "stat": "rushing_yards",
-          "line": 59.5,
-          "predicted_value": 113.0,
-          "side": "over",
-          "edge": 0.479,
-          "is_value_bet": true,
-          "odds": -110,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            96.0,
-            107.0,
-            218.0,
-            125.0,
-            177.0
-          ]
-        },
-        {
-          "player": "Ja'Marr Chase",
-          "stat": "receiving_yards",
-          "line": 95.5,
-          "predicted_value": 91.9,
-          "side": "under",
-          "edge": 0.064,
-          "is_value_bet": true,
-          "odds": -110,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            177.0,
-            94.0,
-            97.0,
-            102.0,
-            96.0
-          ]
-        },
-        {
-          "player": "Tee Higgins",
-          "stat": "receiving_yards",
-          "line": 75.5,
-          "predicted_value": 70.1,
-          "side": "under",
-          "edge": 0.082,
-          "is_value_bet": true,
-          "odds": -115,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            23.0,
-            88.0,
-            58.0,
-            131.0,
-            53.0
-          ]
-        },
-        {
-          "player": "Andrei Iosivas",
-          "stat": "receiving_yards",
-          "line": 11.5,
-          "predicted_value": 33.9,
-          "side": "over",
-          "edge": 0.324,
-          "is_value_bet": true,
-          "odds": -105,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            41.0,
-            5.0,
-            53.0,
-            59.0,
-            12.0
-          ]
-        },
-        {
-          "player": "Mike Gesicki",
-          "stat": "receiving_yards",
-          "line": 22.5,
-          "predicted_value": 40.1,
-          "side": "over",
-          "edge": 0.259,
-          "is_value_bet": true,
-          "odds": -110,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            24.0,
-            37.0,
-            14.0,
-            86.0,
-            68.0
-          ]
-        },
-        {
-          "player": "Laquon Treadwell",
-          "stat": "receiving_yards",
-          "line": 32.5,
-          "predicted_value": 29.7,
-          "side": "under",
-          "edge": 0.032,
-          "is_value_bet": false,
-          "odds": -120,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            24.0,
-            1.0,
-            26.0,
-            15.0,
-            16.0
-          ]
-        },
-        {
-          "player": "Ashton Dulin",
-          "stat": "receiving_yards",
-          "line": 15.5,
-          "predicted_value": 7.1,
-          "side": "under",
-          "edge": 0.136,
-          "is_value_bet": true,
-          "odds": -110,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        },
-        {
-          "player": "Jonathan Taylor",
-          "stat": "receiving_yards",
-          "line": 24.5,
-          "predicted_value": 10.5,
-          "side": "under",
-          "edge": 0.203,
-          "is_value_bet": true,
-          "odds": -115,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            7.0,
-            4.0,
-            0.0,
-            11.0,
-            3.0
-          ]
-        },
-        {
-          "player": "Andrei Iosivas",
-          "stat": "receptions",
-          "line": 1.5,
-          "predicted_value": 2.8,
-          "side": "over",
-          "edge": 0.388,
-          "is_value_bet": true,
-          "odds": 160,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            4.0,
-            1.0,
-            3.0,
-            3.0,
-            2.0
-          ]
-        },
-        {
-          "player": "Ja'Marr Chase",
-          "stat": "receptions",
-          "line": 7.5,
-          "predicted_value": 7.0,
-          "side": "under",
-          "edge": 0.09,
-          "is_value_bet": true,
-          "odds": -125,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            14.0,
-            9.0,
-            6.0,
-            9.0,
-            10.0
-          ]
-        },
-        {
-          "player": "Mike Gesicki",
-          "stat": "receptions",
-          "line": 1.5,
-          "predicted_value": 3.5,
-          "side": "over",
-          "edge": 0.267,
-          "is_value_bet": true,
-          "odds": -170,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            3.0,
-            3.0,
-            2.0,
-            10.0,
-            8.0
-          ]
-        },
-        {
-          "player": "Tee Higgins",
-          "stat": "receptions",
-          "line": 4.5,
-          "predicted_value": 5.4,
-          "side": "over",
-          "edge": 0.116,
-          "is_value_bet": true,
-          "odds": -155,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            2.0,
-            5.0,
-            8.0,
-            11.0,
-            4.0
-          ]
-        },
-        {
-          "player": "Jonathan Taylor",
-          "stat": "receptions",
-          "line": 3.5,
-          "predicted_value": 1.2,
-          "side": "under",
-          "edge": 0.348,
-          "is_value_bet": true,
-          "odds": -135,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            1.0,
-            1.0,
-            0.0,
-            2.0,
-            1.0
-          ]
-        },
-        {
-          "player": "Ashton Dulin",
-          "stat": "receptions",
-          "line": 1.5,
-          "predicted_value": 0.8,
-          "side": "under",
-          "edge": 0.071,
-          "is_value_bet": true,
-          "odds": -155,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        },
-        {
-          "player": "Laquon Treadwell",
-          "stat": "receptions",
-          "line": 2.5,
-          "predicted_value": 2.8,
-          "side": "over",
-          "edge": 0.067,
-          "is_value_bet": true,
-          "odds": -115,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            3.0,
-            1.0,
-            3.0,
-            2.0,
-            1.0
-          ]
-        }
-      ]
-    },
-    {
-      "matchup": "Washington Commanders @ Minnesota Vikings",
-      "home_team": "Minnesota Vikings",
-      "away_team": "Washington Commanders",
-      "commence_time": "2026-12-27T01:00:00.000Z",
-      "predicted_margin": 4.6,
-      "predicted_total": 47.4,
-      "home_win_prob": 0.635,
-      "away_win_prob": 0.365,
-      "spread_line": -7.0,
-      "total_line": 43.5,
-      "sportsbook": "espnbet",
-      "value_bet": null,
-      "high_confidence": null,
-      "upset_watch": {
-        "underdog": "Washington Commanders",
-        "odds": 280,
-        "model_prob": 0.365,
-        "market_prob": 0.252,
-        "favorite": "Minnesota Vikings",
-        "underdog_recent_scores": [
-          22.0,
-          27.0,
-          20.0,
-          22.0,
-          21.0
-        ],
-        "favorite_recent_scores": [
-          10.0,
-          28.0,
-          30.0,
-          10.0,
-          24.0
-        ]
-      },
-      "scoring_fades": [
-        {
-          "team": "Minnesota Vikings",
-          "implied_total": 25.2,
-          "recent_avg": 20.4,
-          "games_used": 5
-        }
-      ],
-      "injury_report": {
-        "home": [],
-        "away": []
-      },
-      "qb_out": {},
-      "suppressed_signals": [],
-      "player_props": [
-        {
-          "player": "Jayden Daniels",
-          "stat": "passing_yards",
-          "line": 184.5,
-          "predicted_value": 222.6,
-          "side": "over",
-          "edge": 0.156,
-          "is_value_bet": true,
-          "odds": -120,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            227.0,
-            38.0,
-            268.0,
-            299.0,
-            255.0
-          ]
-        },
-        {
-          "player": "Kirk Cousins",
-          "stat": "passing_yards",
-          "line": 244.5,
-          "predicted_value": 253.7,
-          "side": "over",
-          "edge": 0.031,
-          "is_value_bet": false,
-          "odds": -120,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            306.0,
-            173.0,
-            245.0,
-            344.0,
-            112.0
-          ]
-        },
-        {
-          "player": "Jayden Daniels",
-          "stat": "rushing_yards",
-          "line": 29.5,
-          "predicted_value": 56.6,
-          "side": "over",
-          "edge": 0.348,
-          "is_value_bet": true,
-          "odds": -105,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            127.0,
-            27.0,
-            36.0,
-            51.0,
-            48.0
-          ]
-        },
-        {
-          "player": "Kirk Cousins",
-          "stat": "rushing_yards",
-          "line": 0.5,
-          "predicted_value": 3.2,
-          "side": "over",
-          "edge": 0.058,
-          "is_value_bet": true,
-          "odds": -105,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            0.0,
-            0.0,
-            3.0,
-            0.0,
-            0.0
-          ]
-        },
-        {
-          "player": "Aaron Jones",
-          "stat": "rushing_yards",
-          "line": 34.5,
-          "predicted_value": 56.0,
-          "side": "over",
-          "edge": 0.284,
-          "is_value_bet": true,
-          "odds": -110,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            86.0,
-            67.0,
-            47.0,
-            45.0,
-            48.0
-          ]
-        },
-        {
-          "player": "Austin Ekeler",
-          "stat": "rushing_yards",
-          "line": 15.5,
-          "predicted_value": 23.4,
-          "side": "over",
-          "edge": 0.109,
-          "is_value_bet": true,
-          "odds": -115,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            22.0,
-            12.0,
-            27.0,
-            47.0,
-            15.0
-          ]
-        },
-        {
-          "player": "Jordan Mason",
-          "stat": "rushing_yards",
-          "line": 44.5,
-          "predicted_value": 22.5,
-          "side": "under",
-          "edge": 0.31,
-          "is_value_bet": true,
-          "odds": 100,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            18.0,
-            5.0,
-            13.0,
-            8.0,
-            78.0
-          ]
-        },
-        {
-          "player": "Rachaad White",
-          "stat": "rushing_yards",
-          "line": 4.5,
-          "predicted_value": 51.9,
-          "side": "over",
-          "edge": 0.441,
-          "is_value_bet": true,
-          "odds": -120,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            90.0,
-            64.0,
-            10.0,
-            30.0,
-            1.0
-          ]
-        },
-        {
-          "player": "Jordan Addison",
-          "stat": "receiving_yards",
-          "line": 49.5,
-          "predicted_value": 58.5,
-          "side": "over",
-          "edge": 0.135,
-          "is_value_bet": true,
-          "odds": -115,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            63.0,
-            35.0,
-            69.0,
-            0.0,
-            29.0
-          ]
-        },
-        {
-          "player": "Justin Jefferson",
-          "stat": "receiving_yards",
-          "line": 79.5,
-          "predicted_value": 77.3,
-          "side": "under",
-          "edge": 0.034,
-          "is_value_bet": false,
-          "odds": -115,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            73.0,
-            144.0,
-            92.0,
-            54.0,
-            58.0
-          ]
-        },
-        {
-          "player": "Stefon Diggs",
-          "stat": "receiving_yards",
-          "line": 41.5,
-          "predicted_value": 61.2,
-          "side": "over",
-          "edge": 0.284,
-          "is_value_bet": true,
-          "odds": -110,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            69.0,
-            82.0,
-            77.0,
-            23.0,
-            81.0
-          ]
-        },
-        {
-          "player": "T.J. Hockenson",
-          "stat": "receiving_yards",
-          "line": 46.5,
-          "predicted_value": 41.3,
-          "side": "under",
-          "edge": 0.089,
-          "is_value_bet": true,
-          "odds": -110,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            52.0,
-            27.0,
-            68.0,
-            9.0,
-            64.0
-          ]
-        },
-        {
-          "player": "Chig Okonkwo",
-          "stat": "receiving_yards",
-          "line": 29.5,
-          "predicted_value": 40.8,
-          "side": "over",
-          "edge": 0.178,
-          "is_value_bet": true,
-          "odds": -110,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            46.0,
-            36.0,
-            63.0,
-            34.0,
-            36.0
-          ]
-        },
-        {
-          "player": "Aaron Jones",
-          "stat": "receiving_yards",
-          "line": 15.5,
-          "predicted_value": 25.6,
-          "side": "over",
-          "edge": 0.13,
-          "is_value_bet": true,
-          "odds": -125,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            20.0,
-            26.0,
-            30.0,
-            30.0,
-            12.0
-          ]
-        },
-        {
-          "player": "Jordan Mason",
-          "stat": "receiving_yards",
-          "line": 1.5,
-          "predicted_value": 8.6,
-          "side": "over",
-          "edge": 0.137,
-          "is_value_bet": true,
-          "odds": 100,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            0.0,
-            0.0,
-            0.0,
-            5.0,
-            0.0
-          ]
-        },
-        {
-          "player": "Chig Okonkwo",
-          "stat": "receptions",
-          "line": 3.5,
-          "predicted_value": 3.5,
-          "side": "over",
-          "edge": 0.028,
-          "is_value_bet": false,
-          "odds": 100,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            5.0,
-            3.0,
-            6.0,
-            3.0,
-            2.0
-          ]
-        },
-        {
-          "player": "T.J. Hockenson",
-          "stat": "receptions",
-          "line": 4.5,
-          "predicted_value": 3.6,
-          "side": "under",
-          "edge": 0.164,
-          "is_value_bet": true,
-          "odds": -120,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            5.0,
-            2.0,
-            5.0,
-            2.0,
-            5.0
-          ]
-        },
-        {
-          "player": "Justin Jefferson",
-          "stat": "receptions",
-          "line": 6.5,
-          "predicted_value": 5.9,
-          "side": "under",
-          "edge": 0.179,
-          "is_value_bet": true,
-          "odds": 115,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            7.0,
-            10.0,
-            8.0,
-            3.0,
-            5.0
-          ]
-        },
-        {
-          "player": "Stefon Diggs",
-          "stat": "receptions",
-          "line": 3.5,
-          "predicted_value": 5.3,
-          "side": "over",
-          "edge": 0.254,
-          "is_value_bet": true,
-          "odds": -155,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            5.0,
-            6.0,
-            6.0,
-            5.0,
-            5.0
-          ]
-        },
-        {
-          "player": "Aaron Jones",
-          "stat": "receptions",
-          "line": 2.5,
-          "predicted_value": 2.9,
-          "side": "over",
-          "edge": 0.088,
-          "is_value_bet": true,
-          "odds": -110,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            2.0,
-            3.0,
-            4.0,
-            5.0,
-            3.0
-          ]
-        },
-        {
-          "player": "Austin Ekeler",
-          "stat": "receptions",
-          "line": 1.5,
-          "predicted_value": 3.2,
-          "side": "over",
-          "edge": 0.351,
-          "is_value_bet": true,
-          "odds": 100,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            2.0,
-            2.0,
-            3.0,
-            4.0,
-            5.0
-          ]
-        },
-        {
-          "player": "Jordan Addison",
-          "stat": "receptions",
-          "line": 4.5,
-          "predicted_value": 4.9,
-          "side": "over",
-          "edge": 0.161,
-          "is_value_bet": true,
-          "odds": 125,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            7.0,
-            5.0,
-            6.0,
-            1.0,
-            3.0
-          ]
-        },
-        {
-          "player": "Rachaad White",
-          "stat": "receptions",
-          "line": 1.5,
-          "predicted_value": 2.3,
-          "side": "over",
-          "edge": 0.273,
-          "is_value_bet": true,
-          "odds": 140,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            2.0,
-            2.0,
-            7.0,
-            1.0,
-            2.0
-          ]
-        },
-        {
-          "player": "Jordan Mason",
-          "stat": "receptions",
-          "line": 0.5,
-          "predicted_value": 1.1,
-          "side": "over",
-          "edge": 0.067,
-          "is_value_bet": true,
-          "odds": -140,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            0.0,
-            0.0,
-            0.0,
-            1.0,
-            0.0
-          ]
-        },
-        {
-          "player": "Van Jefferson",
-          "stat": "receptions",
-          "line": 0.5,
-          "predicted_value": 1.5,
-          "side": "over",
-          "edge": 0.054,
-          "is_value_bet": true,
-          "odds": -240,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            1.0,
-            2.0,
-            0.0,
-            3.0,
-            2.0
-          ]
-        }
-      ]
-    },
-    {
-      "matchup": "Los Angeles Chargers @ Miami Dolphins",
-      "home_team": "Miami Dolphins",
-      "away_team": "Los Angeles Chargers",
-      "commence_time": "2026-12-27T18:00:00.000Z",
-      "predicted_margin": -0.2,
-      "predicted_total": 41.9,
-      "home_win_prob": 0.495,
-      "away_win_prob": 0.505,
-      "spread_line": 4.5,
-      "total_line": 41.5,
-      "sportsbook": "espnbet",
-      "value_bet": {
-        "side": "Miami Dolphins",
-        "edge": 0.163,
-        "odds": 190
-      },
-      "high_confidence": null,
-      "upset_watch": {
-        "underdog": "Miami Dolphins",
-        "odds": 190,
-        "model_prob": 0.495,
-        "market_prob": 0.332,
-        "favorite": "Los Angeles Chargers",
-        "underdog_recent_scores": [
-          9.0,
-          12.0,
-          10.0,
-          23.0,
-          7.0
-        ],
-        "favorite_recent_scores": [
-          24.0,
-          10.0,
-          12.0,
-          41.0,
-          21.0
-        ]
-      },
-      "scoring_fades": [
-        {
-          "team": "Miami Dolphins",
-          "implied_total": 18.5,
-          "recent_avg": 12.2,
-          "games_used": 5
-        }
-      ],
-      "injury_report": {
-        "home": [],
-        "away": []
-      },
-      "qb_out": {},
-      "suppressed_signals": [],
-      "player_props": [
-        {
-          "player": "Justin Herbert",
-          "stat": "passing_yards",
-          "line": 221.5,
-          "predicted_value": 251.5,
-          "side": "over",
-          "edge": 0.13,
-          "is_value_bet": true,
-          "odds": -113,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            195.0,
-            284.0,
-            281.0,
-            346.0,
-            242.0
-          ]
-        },
-        {
-          "player": "Malik Willis",
-          "stat": "passing_yards",
-          "line": 192.5,
-          "predicted_value": 99.4,
-          "side": "under",
-          "edge": 0.351,
-          "is_value_bet": true,
-          "odds": -113,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            122.0,
-            202.0,
-            56.0,
-            34.0,
-            136.0
-          ]
-        },
-        {
-          "player": "Justin Herbert",
-          "stat": "rushing_yards",
-          "line": 25.5,
-          "predicted_value": 21.7,
-          "side": "under",
-          "edge": 0.053,
-          "is_value_bet": true,
-          "odds": -112,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            0.0,
-            28.0,
-            12.0,
-            42.0,
-            0.0
-          ]
-        },
-        {
-          "player": "Malik Willis",
-          "stat": "rushing_yards",
-          "line": 26.5,
-          "predicted_value": 23.5,
-          "side": "under",
-          "edge": 0.039,
-          "is_value_bet": false,
-          "odds": -113,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            41.0,
-            73.0,
-            23.0,
-            -2.0,
-            3.0
-          ]
-        },
-        {
-          "player": "Ladd McConkey",
-          "stat": "receiving_yards",
-          "line": 61.5,
-          "predicted_value": 67.0,
-          "side": "over",
-          "edge": 0.081,
-          "is_value_bet": true,
-          "odds": -113,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            58.0,
-            87.0,
-            94.0,
-            95.0,
-            197.0
-          ]
-        },
-        {
-          "player": "Greg Dulcich",
-          "stat": "receiving_yards",
-          "line": 30.5,
-          "predicted_value": 24.3,
-          "side": "under",
-          "edge": 0.087,
-          "is_value_bet": true,
-          "odds": -115,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            22.0,
-            3.0,
-            12.0,
-            16.0,
-            0.0
-          ]
-        },
-        {
-          "player": "Greg Dulcich",
-          "stat": "receptions",
-          "line": 2.5,
-          "predicted_value": 2.6,
-          "side": "under",
-          "edge": 0.034,
-          "is_value_bet": false,
-          "odds": 115,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            2.0,
-            1.0,
-            2.0,
-            3.0,
-            0.0
-          ]
-        },
-        {
-          "player": "Ladd McConkey",
-          "stat": "receptions",
-          "line": 4.5,
-          "predicted_value": 5.8,
-          "side": "over",
-          "edge": 0.181,
-          "is_value_bet": true,
-          "odds": -149,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            5.0,
-            6.0,
-            8.0,
-            5.0,
-            9.0
-          ]
-        }
-      ]
-    },
-    {
-      "matchup": "Carolina Panthers @ Pittsburgh Steelers",
-      "home_team": "Pittsburgh Steelers",
-      "away_team": "Carolina Panthers",
-      "commence_time": "2026-12-27T18:00:00.000Z",
-      "predicted_margin": -3.2,
-      "predicted_total": 45.8,
-      "home_win_prob": 0.406,
-      "away_win_prob": 0.594,
-      "spread_line": 3.0,
-      "total_line": 42.5,
-      "sportsbook": "espnbet",
-      "value_bet": null,
-      "high_confidence": null,
-      "upset_watch": null,
-      "scoring_fades": [
-        {
-          "team": "Pittsburgh Steelers",
-          "implied_total": 19.8,
-          "recent_avg": 15.6,
-          "games_used": 5
-        }
-      ],
-      "injury_report": {
-        "home": [],
-        "away": []
-      },
-      "qb_out": {},
-      "suppressed_signals": [],
-      "player_props": [
-        {
-          "player": "Jalen Coker",
-          "stat": "receiving_yards",
-          "line": 46.5,
-          "predicted_value": 38.1,
-          "side": "under",
-          "edge": 0.125,
-          "is_value_bet": true,
-          "odds": -114,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            41.0,
-            110.0,
-            8.0,
-            35.0,
-            62.0
-          ]
-        },
-        {
-          "player": "DK Metcalf",
-          "stat": "receiving_yards",
-          "line": 43.5,
-          "predicted_value": 44.0,
-          "side": "over",
-          "edge": 0.008,
-          "is_value_bet": false,
-          "odds": -114,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            49.0,
-            28.0,
-            57.0,
-            42.0,
-            53.0
-          ]
-        },
-        {
-          "player": "Chuba Hubbard",
-          "stat": "receiving_yards",
-          "line": 19.5,
-          "predicted_value": 20.2,
-          "side": "over",
-          "edge": 0.011,
-          "is_value_bet": false,
-          "odds": -114,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            2.0,
-            0.0,
-            15.0,
-            17.0,
-            13.0
-          ]
-        },
-        {
-          "player": "Pat Freiermuth",
-          "stat": "receiving_yards",
-          "line": 24.5,
-          "predicted_value": 42.4,
-          "side": "over",
-          "edge": 0.253,
-          "is_value_bet": true,
-          "odds": -114,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            22.0,
-            16.0,
-            60.0,
-            85.0,
-            15.0
-          ]
-        },
-        {
-          "player": "Darnell Washington",
-          "stat": "receiving_yards",
-          "line": 10.5,
-          "predicted_value": 13.7,
-          "side": "over",
-          "edge": 0.049,
-          "is_value_bet": true,
-          "odds": -114,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            14.0,
-            10.0,
-            0.0,
-            8.0,
-            9.0
-          ]
-        },
-        {
-          "player": "Jaylen Warren",
-          "stat": "receiving_yards",
-          "line": 17.5,
-          "predicted_value": 21.3,
-          "side": "over",
-          "edge": 0.057,
-          "is_value_bet": true,
-          "odds": -114,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            3.0,
-            44.0,
-            41.0,
-            0.0,
-            19.0
-          ]
-        },
-        {
-          "player": "Rico Dowdle",
-          "stat": "receiving_yards",
-          "line": 8.5,
-          "predicted_value": 14.3,
-          "side": "over",
-          "edge": 0.087,
-          "is_value_bet": true,
-          "odds": -114,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            10.0,
-            0.0,
-            28.0,
-            4.0,
-            12.0
-          ]
-        },
-        {
-          "player": "Bryce Young",
-          "stat": "passing_yards",
-          "line": 228.5,
-          "predicted_value": 221.7,
-          "side": "under",
-          "edge": 0.03,
-          "is_value_bet": false,
-          "odds": -114,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            191.0,
-            219.0,
-            158.0,
-            203.0,
-            251.0
-          ]
-        },
-        {
-          "player": "Jalen Coker",
-          "stat": "receptions",
-          "line": 3.5,
-          "predicted_value": 2.9,
-          "side": "under",
-          "edge": 0.191,
-          "is_value_bet": true,
-          "odds": 112,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            3.0,
-            4.0,
-            2.0,
-            2.0,
-            7.0
-          ]
-        },
-        {
-          "player": "DK Metcalf",
-          "stat": "receptions",
-          "line": 3.5,
-          "predicted_value": 3.6,
-          "side": "over",
-          "edge": 0.04,
-          "is_value_bet": false,
-          "odds": -106,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            4.0,
-            3.0,
-            3.0,
-            3.0,
-            3.0
-          ]
-        },
-        {
-          "player": "Chuba Hubbard",
-          "stat": "receptions",
-          "line": 2.5,
-          "predicted_value": 2.6,
-          "side": "under",
-          "edge": 0.06,
-          "is_value_bet": true,
-          "odds": 128,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            1.0,
-            0.0,
-            4.0,
-            4.0,
-            4.0
-          ]
-        },
-        {
-          "player": "Darnell Washington",
-          "stat": "receptions",
-          "line": 1.5,
-          "predicted_value": 1.5,
-          "side": "over",
-          "edge": 0.077,
-          "is_value_bet": true,
-          "odds": 120,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            3.0,
-            1.0,
-            0.0,
-            1.0,
-            1.0
-          ]
-        },
-        {
-          "player": "Jaylen Warren",
-          "stat": "receptions",
-          "line": 2.5,
-          "predicted_value": 2.5,
-          "side": "under",
-          "edge": 0.007,
-          "is_value_bet": false,
-          "odds": -108,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            1.0,
-            5.0,
-            5.0,
-            0.0,
-            4.0
-          ]
-        },
-        {
-          "player": "Pat Freiermuth",
-          "stat": "receptions",
-          "line": 2.5,
-          "predicted_value": 4.0,
-          "side": "over",
-          "edge": 0.263,
-          "is_value_bet": true,
-          "odds": -130,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            3.0,
-            3.0,
-            7.0,
-            8.0,
-            3.0
-          ]
-        },
-        {
-          "player": "Rico Dowdle",
-          "stat": "receptions",
-          "line": 1.5,
-          "predicted_value": 1.5,
-          "side": "over",
-          "edge": 0.017,
-          "is_value_bet": false,
-          "odds": -106,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            1.0,
-            0.0,
-            3.0,
-            1.0,
-            2.0
-          ]
-        },
-        {
-          "player": "Chuba Hubbard",
-          "stat": "rushing_yards",
-          "line": 80.5,
-          "predicted_value": 64.9,
-          "side": "under",
-          "edge": 0.208,
-          "is_value_bet": true,
-          "odds": -114,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            58.0,
-            43.0,
-            92.0,
-            32.0,
-            152.0
-          ]
-        },
-        {
-          "player": "Jaylen Warren",
-          "stat": "rushing_yards",
-          "line": 54.5,
-          "predicted_value": 37.6,
-          "side": "under",
-          "edge": 0.223,
-          "is_value_bet": true,
-          "odds": -114,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            12.0,
-            48.0,
-            71.0,
-            21.0,
-            6.0
-          ]
-        },
-        {
-          "player": "Rico Dowdle",
-          "stat": "rushing_yards",
-          "line": 38.5,
-          "predicted_value": 71.4,
-          "side": "over",
-          "edge": 0.375,
-          "is_value_bet": true,
-          "odds": -114,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            131.0,
-            149.0,
-            23.0,
-            104.0,
-            72.0
-          ]
-        },
-        {
-          "player": "Bryce Young",
-          "stat": "rushing_yards",
-          "line": 3.5,
-          "predicted_value": 22.4,
-          "side": "over",
-          "edge": 0.22,
-          "is_value_bet": true,
-          "odds": -128,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            29.0,
-            12.0,
-            68.0,
-            8.0,
-            24.0
-          ]
-        },
-        {
-          "player": "Jonathon Brooks",
-          "stat": "rushing_yards",
-          "line": 16.5,
-          "predicted_value": 17.1,
-          "side": "over",
-          "edge": 0.009,
-          "is_value_bet": false,
-          "odds": -114,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            7.0,
-            18.0,
-            -3.0
-          ]
-        }
-      ]
-    },
-    {
-      "matchup": "Tampa Bay Buccaneers @ Atlanta Falcons",
-      "home_team": "Atlanta Falcons",
-      "away_team": "Tampa Bay Buccaneers",
-      "commence_time": "2026-12-27T18:00:00.000Z",
-      "predicted_margin": 4.8,
-      "predicted_total": 47.7,
-      "home_win_prob": 0.639,
-      "away_win_prob": 0.361,
-      "spread_line": 3.0,
-      "total_line": 42.5,
-      "sportsbook": "espnbet",
-      "value_bet": {
-        "side": "Atlanta Falcons",
-        "edge": 0.227,
-        "odds": 135
-      },
-      "high_confidence": null,
-      "upset_watch": {
-        "underdog": "Atlanta Falcons",
-        "odds": 135,
-        "model_prob": 0.639,
-        "market_prob": 0.412,
-        "favorite": "Tampa Bay Buccaneers",
-        "underdog_recent_scores": [
-          13.0,
-          14.0,
-          12.0,
-          13.0,
-          22.0
-        ],
-        "favorite_recent_scores": [
-          21.0,
-          20.0,
-          20.0,
-          33.0,
-          20.0
-        ]
-      },
-      "scoring_fades": [
-        {
-          "team": "Atlanta Falcons",
-          "implied_total": 19.8,
-          "recent_avg": 14.8,
-          "games_used": 5
-        }
-      ],
-      "injury_report": {
-        "home": [],
-        "away": []
-      },
-      "qb_out": {},
-      "suppressed_signals": [],
-      "player_props": [
-        {
-          "player": "Baker Mayfield",
-          "stat": "passing_yards",
-          "line": 217.5,
-          "predicted_value": 268.0,
-          "side": "over",
-          "edge": 0.213,
-          "is_value_bet": true,
-          "odds": -113,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            288.0,
-            303.0,
-            359.0,
-            221.0,
-            185.0
-          ]
-        },
-        {
-          "player": "Daniel Jones",
-          "stat": "passing_yards",
-          "line": 212.5,
-          "predicted_value": 208.2,
-          "side": "under",
-          "edge": 0.017,
-          "is_value_bet": false,
-          "odds": -113,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            205.0,
-            99.0,
-            264.0,
-            174.0,
-            190.0
-          ]
-        },
-        {
-          "player": "Baker Mayfield",
-          "stat": "rushing_yards",
-          "line": 16.5,
-          "predicted_value": 22.5,
-          "side": "over",
-          "edge": 0.077,
-          "is_value_bet": true,
-          "odds": -115,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            25.0,
-            42.0,
-            2.0,
-            68.0,
-            23.0
-          ]
-        },
-        {
-          "player": "Sean Tucker",
-          "stat": "rushing_yards",
-          "line": 75.5,
-          "predicted_value": 24.3,
-          "side": "under",
-          "edge": 0.468,
-          "is_value_bet": true,
-          "odds": -110,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            3.0,
-            47.0,
-            17.0,
-            39.0,
-            16.0
-          ]
-        },
-        {
-          "player": "Daniel Jones",
-          "stat": "rushing_yards",
-          "line": 8.5,
-          "predicted_value": 33.3,
-          "side": "over",
-          "edge": 0.305,
-          "is_value_bet": true,
-          "odds": -113,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            56.0,
-            20.0,
-            1.0,
-            54.0,
-            26.0
-          ]
-        },
-        {
-          "player": "Cade Otton",
-          "stat": "receiving_yards",
-          "line": 25.5,
-          "predicted_value": 34.6,
-          "side": "over",
-          "edge": 0.133,
-          "is_value_bet": true,
-          "odds": -113,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            30.0,
-            20.0,
-            70.0,
-            24.0,
-            32.0
-          ]
-        },
-        {
-          "player": "Jalen McMillan",
-          "stat": "receiving_yards",
-          "line": 26.5,
-          "predicted_value": 51.4,
-          "side": "over",
-          "edge": 0.323,
-          "is_value_bet": true,
-          "odds": -115,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            75.0,
-            57.0,
-            51.0,
-            74.0,
-            41.0
-          ]
-        },
-        {
-          "player": "Kyle Pitts",
-          "stat": "receiving_yards",
-          "line": 44.5,
-          "predicted_value": 21.8,
-          "side": "under",
-          "edge": 0.303,
-          "is_value_bet": true,
-          "odds": -114,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            14.0,
-            28.0,
-            7.0,
-            44.0,
-            15.0
-          ]
-        },
-        {
-          "player": "Chris Godwin",
-          "stat": "receiving_yards",
-          "line": 10.5,
-          "predicted_value": 67.5,
-          "side": "over",
-          "edge": 0.494,
-          "is_value_bet": true,
-          "odds": -108,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            53.0,
-            69.0,
-            64.0,
-            125.0,
-            65.0
-          ]
-        },
-        {
-          "player": "Cade Otton",
-          "stat": "receptions",
-          "line": 3.5,
-          "predicted_value": 3.0,
-          "side": "under",
-          "edge": 0.023,
-          "is_value_bet": false,
-          "odds": -160,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            1.0,
-            4.0,
-            3.0,
-            2.0,
-            2.0
-          ]
-        },
-        {
-          "player": "Jalen McMillan",
-          "stat": "receptions",
-          "line": 2.5,
-          "predicted_value": 4.0,
-          "side": "over",
-          "edge": 0.285,
-          "is_value_bet": true,
-          "odds": -116,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            5.0,
-            5.0,
-            5.0,
-            5.0,
-            2.0
-          ]
-        },
-        {
-          "player": "Kyle Pitts",
-          "stat": "receptions",
-          "line": 4.5,
-          "predicted_value": 2.3,
-          "side": "under",
-          "edge": 0.345,
-          "is_value_bet": true,
-          "odds": -130,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            1.0,
-            4.0,
-            1.0,
-            4.0,
-            2.0
-          ]
-        },
-        {
-          "player": "Chris Godwin",
-          "stat": "receptions",
-          "line": 1.5,
-          "predicted_value": 6.3,
-          "side": "over",
-          "edge": 0.465,
-          "is_value_bet": true,
-          "odds": -128,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            6.0,
-            6.0,
-            5.0,
-            11.0,
-            7.0
-          ]
-        }
-      ]
-    },
-    {
-      "matchup": "Cleveland Browns @ Baltimore Ravens",
-      "home_team": "Baltimore Ravens",
-      "away_team": "Cleveland Browns",
-      "commence_time": "2026-12-27T18:00:00.000Z",
-      "predicted_margin": -1.7,
-      "predicted_total": 46.4,
-      "home_win_prob": 0.451,
-      "away_win_prob": 0.549,
-      "spread_line": -3.0,
-      "total_line": 41.5,
-      "sportsbook": "espnbet",
-      "value_bet": null,
-      "high_confidence": null,
-      "upset_watch": {
-        "underdog": "Cleveland Browns",
-        "odds": 140,
-        "model_prob": 0.549,
-        "market_prob": 0.401,
-        "favorite": "Baltimore Ravens",
-        "underdog_recent_scores": [
-          27.0,
-          13.0,
-          27.0,
-          27.0,
-          13.0
-        ],
-        "favorite_recent_scores": [
-          20.0,
-          33.0,
-          23.0,
-          32.0,
-          13.0
-        ]
-      },
-      "scoring_fades": [],
-      "injury_report": {
-        "home": [],
-        "away": []
-      },
-      "qb_out": {},
-      "suppressed_signals": [],
-      "player_props": [
-        {
-          "player": "Jacoby Brissett",
-          "stat": "passing_yards",
-          "line": 228.5,
-          "predicted_value": 164.8,
-          "side": "under",
-          "edge": 0.263,
-          "is_value_bet": true,
-          "odds": -114,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            98.0,
-            168.0,
-            160.0,
-            132.0,
-            -2.0
-          ]
-        },
-        {
-          "player": "Derrick Henry",
-          "stat": "receptions",
-          "line": 1.5,
-          "predicted_value": 1.3,
-          "side": "under",
-          "edge": 0.035,
-          "is_value_bet": false,
-          "odds": -114,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            2.0,
-            2.0,
-            2.0,
-            0.0,
-            0.0
-          ]
-        },
-        {
-          "player": "Zay Flowers",
-          "stat": "receptions",
-          "line": 5.5,
-          "predicted_value": 4.1,
-          "side": "under",
-          "edge": 0.286,
-          "is_value_bet": true,
-          "odds": -108,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            3.0,
-            6.0,
-            5.0,
-            2.0,
-            1.0
-          ]
-        },
-        {
-          "player": "Justice Hill",
-          "stat": "receptions",
-          "line": 2.5,
-          "predicted_value": 2.7,
-          "side": "over",
-          "edge": 0.004,
-          "is_value_bet": false,
-          "odds": -132,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            4.0,
-            5.0,
-            0.0,
-            4.0,
-            2.0
-          ]
-        },
-        {
-          "player": "Mark Andrews",
-          "stat": "receptions",
-          "line": 2.5,
-          "predicted_value": 2.8,
-          "side": "under",
-          "edge": 0.002,
-          "is_value_bet": false,
-          "odds": 112,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            4.0,
-            2.0,
-            4.0,
-            2.0,
-            5.0
-          ]
-        },
-        {
-          "player": "Jerry Jeudy",
-          "stat": "receptions",
-          "line": 1.5,
-          "predicted_value": 6.2,
-          "side": "over",
-          "edge": 0.384,
-          "is_value_bet": true,
-          "odds": -188,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            5.0,
-            11.0,
-            2.0,
-            12.0,
-            6.0
-          ]
-        },
-        {
-          "player": "Derrick Henry",
-          "stat": "receiving_yards",
-          "line": 8.5,
-          "predicted_value": 13.6,
-          "side": "over",
-          "edge": 0.078,
-          "is_value_bet": true,
-          "odds": -114,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            27.0,
-            18.0,
-            23.0,
-            0.0,
-            0.0
-          ]
-        },
-        {
-          "player": "Justice Hill",
-          "stat": "receiving_yards",
-          "line": 17.5,
-          "predicted_value": 23.3,
-          "side": "over",
-          "edge": 0.087,
-          "is_value_bet": true,
-          "odds": -114,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            15.0,
-            61.0,
-            0.0,
-            13.0,
-            7.0
-          ]
-        },
-        {
-          "player": "Mark Andrews",
-          "stat": "receiving_yards",
-          "line": 23.5,
-          "predicted_value": 37.5,
-          "side": "over",
-          "edge": 0.204,
-          "is_value_bet": true,
-          "odds": -114,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            37.0,
-            68.0,
-            54.0,
-            27.0,
-            61.0
-          ]
-        },
-        {
-          "player": "Zay Flowers",
-          "stat": "receiving_yards",
-          "line": 68.5,
-          "predicted_value": 54.8,
-          "side": "under",
-          "edge": 0.199,
-          "is_value_bet": true,
-          "odds": -114,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            74.0,
-            53.0,
-            100.0,
-            31.0,
-            12.0
-          ]
-        },
-        {
-          "player": "Jerry Jeudy",
-          "stat": "receiving_yards",
-          "line": 19.5,
-          "predicted_value": 78.6,
-          "side": "over",
-          "edge": 0.488,
-          "is_value_bet": true,
-          "odds": -114,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            64.0,
-            108.0,
-            20.0,
-            94.0,
-            63.0
-          ]
-        },
-        {
-          "player": "Derrick Henry",
-          "stat": "rushing_yards",
-          "line": 59.5,
-          "predicted_value": 103.9,
-          "side": "over",
-          "edge": 0.44,
-          "is_value_bet": true,
-          "odds": -114,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            162.0,
-            147.0,
-            138.0,
-            186.0,
-            84.0
-          ]
-        },
-        {
-          "player": "Jacoby Brissett",
-          "stat": "rushing_yards",
-          "line": 5.5,
-          "predicted_value": 11.0,
-          "side": "over",
-          "edge": 0.076,
-          "is_value_bet": true,
-          "odds": -114,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            0.0,
-            3.0,
-            10.0,
-            11.0,
-            0.0
-          ]
-        },
-        {
-          "player": "Justice Hill",
-          "stat": "rushing_yards",
-          "line": 22.5,
-          "predicted_value": 18.0,
-          "side": "under",
-          "edge": 0.063,
-          "is_value_bet": true,
-          "odds": -114,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            6.0,
-            7.0,
-            30.0,
-            12.0,
-            50.0
-          ]
-        }
-      ]
-    },
-    {
-      "matchup": "New England Patriots @ New York Jets",
-      "home_team": "New York Jets",
-      "away_team": "New England Patriots",
-      "commence_time": "2026-12-27T18:00:00.000Z",
-      "predicted_margin": -2.7,
-      "predicted_total": 45.9,
-      "home_win_prob": 0.421,
-      "away_win_prob": 0.579,
-      "spread_line": -2.5,
-      "total_line": 41.5,
-      "sportsbook": "espnbet",
-      "value_bet": null,
-      "high_confidence": null,
-      "upset_watch": null,
-      "scoring_fades": [],
-      "injury_report": {
-        "home": [],
-        "away": []
-      },
-      "qb_out": {},
-      "suppressed_signals": [],
-      "player_props": [
-        {
-          "player": "Geno Smith",
-          "stat": "passing_yards",
-          "line": 215.5,
-          "predicted_value": 227.6,
-          "side": "over",
-          "edge": 0.074,
-          "is_value_bet": true,
-          "odds": -105,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            233.0,
-            149.0,
-            314.0,
-            160.0,
-            223.0
-          ]
-        },
-        {
-          "player": "Tommy DeVito",
-          "stat": "passing_yards",
-          "line": 186.5,
-          "predicted_value": 140.5,
-          "side": "under",
-          "edge": 0.208,
-          "is_value_bet": true,
-          "odds": -110,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            177.0,
-            55.0,
-            14.0,
-            189.0,
-            68.0
-          ]
-        },
-        {
-          "player": "Geno Smith",
-          "stat": "rushing_yards",
-          "line": 4.5,
-          "predicted_value": 11.0,
-          "side": "over",
-          "edge": 0.08,
-          "is_value_bet": true,
-          "odds": -120,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            0.0,
-            5.0,
-            8.0,
-            19.0,
-            14.0
-          ]
-        },
-        {
-          "player": "Braelon Allen",
-          "stat": "rushing_yards",
-          "line": 59.5,
-          "predicted_value": 22.2,
-          "side": "under",
-          "edge": 0.394,
-          "is_value_bet": true,
-          "odds": -120,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            43.0,
-            5.0,
-            5.0,
-            26.0,
-            15.0
-          ]
-        },
-        {
-          "player": "Breece Hall",
-          "stat": "rushing_yards",
-          "line": 42.5,
-          "predicted_value": 50.0,
-          "side": "over",
-          "edge": 0.113,
-          "is_value_bet": true,
-          "odds": -110,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            60.0,
-            30.0,
-            52.0,
-            45.0,
-            57.0
-          ]
-        },
-        {
-          "player": "Tommy DeVito",
-          "stat": "rushing_yards",
-          "line": 11.5,
-          "predicted_value": 23.1,
-          "side": "over",
-          "edge": 0.147,
-          "is_value_bet": true,
-          "odds": -120,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            36.0,
-            5.0,
-            0.0,
-            32.0,
-            0.0
-          ]
-        },
-        {
-          "player": "Garrett Wilson",
-          "stat": "receiving_yards",
-          "line": 55.5,
-          "predicted_value": 61.2,
-          "side": "over",
-          "edge": 0.117,
-          "is_value_bet": true,
-          "odds": 100,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            114.0,
-            56.0,
-            54.0,
-            66.0,
-            51.0
-          ]
-        },
-        {
-          "player": "Adonai Mitchell",
-          "stat": "receiving_yards",
-          "line": 31.5,
-          "predicted_value": 16.9,
-          "side": "under",
-          "edge": 0.201,
-          "is_value_bet": true,
-          "odds": -120,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            0.0,
-            0.0,
-            36.0,
-            22.0,
-            0.0
-          ]
-        },
-        {
-          "player": "Breece Hall",
-          "stat": "receiving_yards",
-          "line": 16.5,
-          "predicted_value": 22.5,
-          "side": "over",
-          "edge": 0.101,
-          "is_value_bet": true,
-          "odds": -110,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            0.0,
-            21.0,
-            38.0,
-            8.0,
-            15.0
-          ]
-        },
-        {
-          "player": "Demario Douglas",
-          "stat": "receiving_yards",
-          "line": 28.5,
-          "predicted_value": 35.6,
-          "side": "over",
-          "edge": 0.138,
-          "is_value_bet": true,
-          "odds": 100,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            20.0,
-            11.0,
-            33.0,
-            46.0,
-            34.0
-          ]
-        },
-        {
-          "player": "Hunter Henry",
-          "stat": "receiving_yards",
-          "line": 30.5,
-          "predicted_value": 53.7,
-          "side": "over",
-          "edge": 0.292,
-          "is_value_bet": true,
-          "odds": -125,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            44.0,
-            75.0,
-            25.0,
-            39.0,
-            0.0
-          ]
-        },
-        {
-          "player": "Mack Hollins",
-          "stat": "receiving_yards",
-          "line": 30.5,
-          "predicted_value": 20.0,
-          "side": "under",
-          "edge": 0.186,
-          "is_value_bet": true,
-          "odds": 100,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            33.0,
-            25.0,
-            19.0,
-            12.0,
-            73.0
-          ]
-        },
-        {
-          "player": "Romeo Doubs",
-          "stat": "receiving_yards",
-          "line": 23.5,
-          "predicted_value": 35.9,
-          "side": "over",
-          "edge": 0.172,
-          "is_value_bet": true,
-          "odds": -120,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            54.0,
-            40.0,
-            20.0,
-            58.0,
-            13.0
-          ]
-        },
-        {
-          "player": "Adonai Mitchell",
-          "stat": "receptions",
-          "line": 2.5,
-          "predicted_value": 1.6,
-          "side": "under",
-          "edge": 0.104,
-          "is_value_bet": true,
-          "odds": -155,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            0.0,
-            0.0,
-            1.0,
-            2.0,
-            0.0
-          ]
-        },
-        {
-          "player": "Braelon Allen",
-          "stat": "receptions",
-          "line": 1.5,
-          "predicted_value": 1.4,
-          "side": "over",
-          "edge": 0.032,
-          "is_value_bet": false,
-          "odds": 110,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            4.0,
-            0.0,
-            1.0,
-            0.0,
-            2.0
-          ]
-        },
-        {
-          "player": "Breece Hall",
-          "stat": "receptions",
-          "line": 2.5,
-          "predicted_value": 2.6,
-          "side": "over",
-          "edge": 0.091,
-          "is_value_bet": true,
-          "odds": 120,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            0.0,
-            2.0,
-            5.0,
-            1.0,
-            3.0
-          ]
-        },
-        {
-          "player": "Demario Douglas",
-          "stat": "receptions",
-          "line": 2.5,
-          "predicted_value": 3.4,
-          "side": "over",
-          "edge": 0.213,
-          "is_value_bet": true,
-          "odds": -105,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            4.0,
-            3.0,
-            4.0,
-            4.0,
-            3.0
-          ]
-        },
-        {
-          "player": "Garrett Wilson",
-          "stat": "receptions",
-          "line": 4.5,
-          "predicted_value": 5.0,
-          "side": "over",
-          "edge": 0.102,
-          "is_value_bet": true,
-          "odds": -115,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            7.0,
-            3.0,
-            6.0,
-            7.0,
-            4.0
-          ]
-        },
-        {
-          "player": "Hunter Henry",
-          "stat": "receptions",
-          "line": 3.5,
-          "predicted_value": 4.9,
-          "side": "over",
-          "edge": 0.357,
-          "is_value_bet": true,
-          "odds": 130,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            5.0,
-            7.0,
-            4.0,
-            4.0,
-            0.0
-          ]
-        },
-        {
-          "player": "Mack Hollins",
-          "stat": "receptions",
-          "line": 3.5,
-          "predicted_value": 2.0,
-          "side": "under",
-          "edge": 0.237,
-          "is_value_bet": true,
-          "odds": -140,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            2.0,
-            3.0,
-            1.0,
-            1.0,
-            3.0
-          ]
-        },
-        {
-          "player": "Romeo Doubs",
-          "stat": "receptions",
-          "line": 2.5,
-          "predicted_value": 3.3,
-          "side": "over",
-          "edge": 0.266,
-          "is_value_bet": true,
-          "odds": 140,
-          "sportsbook": "espnbet",
-          "recent_games": [
-            3.0,
-            3.0,
-            2.0,
-            7.0,
-            2.0
-          ]
-        }
-      ]
-    },
-    {
-      "matchup": "Arizona Cardinals @ New Orleans Saints",
-      "home_team": "New Orleans Saints",
-      "away_team": "Arizona Cardinals",
-      "commence_time": "2026-12-27T18:00:00.000Z",
-      "predicted_margin": -0.7,
-      "predicted_total": 46.9,
-      "home_win_prob": 0.48,
-      "away_win_prob": 0.52,
-      "spread_line": -6.5,
-      "total_line": 44.5,
-      "sportsbook": "espnbet",
-      "value_bet": null,
-      "high_confidence": null,
-      "upset_watch": {
-        "underdog": "Arizona Cardinals",
-        "odds": 240,
-        "model_prob": 0.52,
-        "market_prob": 0.283,
-        "favorite": "New Orleans Saints",
-        "underdog_recent_scores": [
-          6.0,
-          7.0,
-          17.0,
-          39.0,
-          14.0
-        ],
-        "favorite_recent_scores": [
-          13.0,
-          9.0,
-          20.0,
-          35.0,
-          32.0
-        ]
-      },
-      "scoring_fades": [
-        {
-          "team": "New Orleans Saints",
-          "implied_total": 25.5,
-          "recent_avg": 21.8,
-          "games_used": 5
-        }
-      ],
-      "injury_report": {
-        "home": [],
-        "away": []
-      },
-      "qb_out": {},
-      "suppressed_signals": [],
-      "player_props": [
-        {
-          "player": "Chris Olave",
-          "stat": "receiving_yards",
-          "line": 68.5,
-          "predicted_value": 56.6,
-          "side": "under",
-          "edge": 0.177,
-          "is_value_bet": true,
-          "odds": -111,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            87.0,
-            10.0,
-            5.0,
-            107.0,
-            13.0
-          ]
-        },
-        {
-          "player": "Trey McBride",
-          "stat": "receiving_yards",
-          "line": 60.5,
-          "predicted_value": 74.9,
-          "side": "over",
-          "edge": 0.207,
-          "is_value_bet": true,
-          "odds": -113,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            70.0,
-            87.0,
-            20.0,
-            123.0,
-            65.0
-          ]
-        },
-        {
-          "player": "Devaughn Vele",
-          "stat": "receiving_yards",
-          "line": 26.5,
-          "predicted_value": 21.0,
-          "side": "under",
-          "edge": 0.085,
-          "is_value_bet": true,
-          "odds": -111,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            0.0,
-            21.0,
-            27.0,
-            50.0,
-            0.0
-          ]
-        },
-        {
-          "player": "Juwan Johnson",
-          "stat": "receiving_yards",
-          "line": 36.5,
-          "predicted_value": 38.2,
-          "side": "over",
-          "edge": 0.033,
-          "is_value_bet": false,
-          "odds": -109,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            50.0,
-            12.0,
-            27.0,
-            66.0,
-            80.0
-          ]
-        },
-        {
-          "player": "Simi Fehoko",
-          "stat": "receiving_yards",
-          "line": 17.5,
-          "predicted_value": 22.9,
-          "side": "over",
-          "edge": 0.075,
-          "is_value_bet": true,
-          "odds": -115,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            17.0,
-            44.0,
-            45.0,
-            0.0,
-            0.0
-          ]
-        },
-        {
-          "player": "Spencer Rattler",
-          "stat": "passing_yards",
-          "line": 244.5,
-          "predicted_value": 194.0,
-          "side": "under",
-          "edge": 0.217,
-          "is_value_bet": true,
-          "odds": -111,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            156.0,
-            135.0,
-            153.0,
-            218.0,
-            240.0
-          ]
-        },
-        {
-          "player": "Chris Olave",
-          "stat": "receptions",
-          "line": 5.5,
-          "predicted_value": 4.6,
-          "side": "under",
-          "edge": 0.136,
-          "is_value_bet": true,
-          "odds": -136,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            8.0,
-            2.0,
-            1.0,
-            8.0,
-            1.0
-          ]
-        },
-        {
-          "player": "Devaughn Vele",
-          "stat": "receptions",
-          "line": 2.5,
-          "predicted_value": 2.1,
-          "side": "under",
-          "edge": 0.074,
-          "is_value_bet": true,
-          "odds": -121,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            0.0,
-            2.0,
-            2.0,
-            4.0,
-            0.0
-          ]
-        },
-        {
-          "player": "Juwan Johnson",
-          "stat": "receptions",
-          "line": 3.5,
-          "predicted_value": 3.7,
-          "side": "over",
-          "edge": 0.022,
-          "is_value_bet": false,
-          "odds": -119,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            4.0,
-            2.0,
-            2.0,
-            6.0,
-            6.0
-          ]
-        },
-        {
-          "player": "Simi Fehoko",
-          "stat": "receptions",
-          "line": 1.5,
-          "predicted_value": 1.7,
-          "side": "under",
-          "edge": 0.037,
-          "is_value_bet": false,
-          "odds": 125,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            1.0,
-            2.0,
-            3.0,
-            0.0,
-            0.0
-          ]
-        },
-        {
-          "player": "Trey McBride",
-          "stat": "receptions",
-          "line": 6.5,
-          "predicted_value": 6.6,
-          "side": "under",
-          "edge": 0.02,
-          "is_value_bet": false,
-          "odds": 102,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            7.0,
-            9.0,
-            3.0,
-            12.0,
-            7.0
-          ]
-        },
-        {
-          "player": "Audric Estime",
-          "stat": "rushing_yards",
-          "line": 30.5,
-          "predicted_value": 24.1,
-          "side": "under",
-          "edge": 0.084,
-          "is_value_bet": true,
-          "odds": -114,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            12.0,
-            13.0,
-            48.0,
-            24.0,
-            34.0
-          ]
-        },
-        {
-          "player": "Spencer Rattler",
-          "stat": "rushing_yards",
-          "line": 18.5,
-          "predicted_value": 13.7,
-          "side": "under",
-          "edge": 0.064,
-          "is_value_bet": true,
-          "odds": -113,
-          "sportsbook": "draftkings",
-          "recent_games": [
-            0.0,
-            0.0,
-            28.0,
-            46.0,
-            11.0
-          ]
-        }
-      ]
-    },
     {
       "matchup": "Tennessee Titans @ Las Vegas Raiders",
       "home_team": "Las Vegas Raiders",
       "away_team": "Tennessee Titans",
       "commence_time": "2026-12-27T21:05:00.000Z",
-      "predicted_margin": -0.7,
-      "predicted_total": 45.7,
-      "home_win_prob": 0.48,
-      "away_win_prob": 0.52,
+      "predicted_margin": -1.0,
+      "predicted_total": 46.3,
+      "home_win_prob": 0.471,
+      "away_win_prob": 0.529,
       "spread_line": -3.0,
       "total_line": 51.5,
-      "sportsbook": "espnbet",
+      "sportsbook": "bovada",
       "value_bet": null,
       "high_confidence": null,
       "upset_watch": {
         "underdog": "Tennessee Titans",
         "odds": 135,
-        "model_prob": 0.52,
-        "market_prob": 0.412,
+        "model_prob": 0.529,
+        "market_prob": 0.409,
         "favorite": "Las Vegas Raiders",
         "underdog_recent_scores": [
           30.0,
@@ -4741,8 +45,50 @@
         }
       ],
       "injury_report": {
-        "home": [],
-        "away": []
+        "home": [
+          {
+            "player": "Maxx Crosby",
+            "position": "DE",
+            "status": "Questionable"
+          },
+          {
+            "player": "Jeremy Chinn",
+            "position": "S",
+            "status": "Out"
+          },
+          {
+            "player": "Michael Mayer",
+            "position": "TE",
+            "status": "Out"
+          }
+        ],
+        "away": [
+          {
+            "player": "John Franklin-Myers",
+            "position": "DE",
+            "status": "Out"
+          },
+          {
+            "player": "Tommy Townsend",
+            "position": "P",
+            "status": "Questionable"
+          },
+          {
+            "player": "Truman Jones",
+            "position": "DE",
+            "status": "Out"
+          },
+          {
+            "player": "James Williams",
+            "position": "LB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Carnell Tate",
+            "position": "WR",
+            "status": "Out"
+          }
+        ]
       },
       "qb_out": {},
       "suppressed_signals": [],
@@ -4750,12 +96,12 @@
         {
           "player": "Tony Pollard",
           "stat": "rushing_yards",
-          "line": 87.5,
+          "line": 91.5,
           "predicted_value": 65.6,
           "side": "under",
-          "edge": 0.278,
+          "edge": 0.318,
           "is_value_bet": true,
-          "odds": -114,
+          "odds": -113,
           "sportsbook": "fanduel",
           "recent_games": [
             35.0,
@@ -4768,12 +114,12 @@
         {
           "player": "Brock Bowers",
           "stat": "receiving_yards",
-          "line": 78.5,
+          "line": 81.5,
           "predicted_value": 69.8,
           "side": "under",
-          "edge": 0.131,
+          "edge": 0.173,
           "is_value_bet": true,
-          "odds": -114,
+          "odds": -113,
           "sportsbook": "fanduel",
           "recent_games": [
             49.0,
@@ -4784,32 +130,50 @@
           ]
         },
         {
-          "player": "Michael Mayer",
+          "player": "Calvin Ridley",
           "stat": "receiving_yards",
-          "line": 28.5,
-          "predicted_value": 21.3,
-          "side": "under",
-          "edge": 0.108,
+          "line": 27.5,
+          "predicted_value": 59.7,
+          "side": "over",
+          "edge": 0.39,
           "is_value_bet": true,
-          "odds": -114,
+          "odds": -113,
           "sportsbook": "fanduel",
           "recent_games": [
-            68.0,
+            59.0,
+            41.0,
+            78.0,
+            84.0,
+            76.0
+          ]
+        },
+        {
+          "player": "Daniel Bellinger",
+          "stat": "receiving_yards",
+          "line": 9.5,
+          "predicted_value": 18.8,
+          "side": "over",
+          "edge": 0.162,
+          "is_value_bet": true,
+          "odds": -102,
+          "sportsbook": "fanduel",
+          "recent_games": [
             11.0,
-            0.0,
-            14.0,
-            21.0
+            45.0,
+            35.0,
+            5.0,
+            9.0
           ]
         },
         {
           "player": "Tony Pollard",
           "stat": "receiving_yards",
-          "line": 14.5,
+          "line": 15.5,
           "predicted_value": 19.8,
           "side": "over",
-          "edge": 0.079,
+          "edge": 0.064,
           "is_value_bet": true,
-          "odds": -114,
+          "odds": -113,
           "sportsbook": "fanduel",
           "recent_games": [
             33.0,
@@ -4822,12 +186,12 @@
         {
           "player": "Tre Tucker",
           "stat": "receiving_yards",
-          "line": 30.5,
+          "line": 36.5,
           "predicted_value": 28.3,
           "side": "under",
-          "edge": 0.033,
-          "is_value_bet": false,
-          "odds": -114,
+          "edge": 0.123,
+          "is_value_bet": true,
+          "odds": -113,
           "sportsbook": "fanduel",
           "recent_games": [
             7.0,
@@ -4838,14 +202,68 @@
           ]
         },
         {
+          "player": "Jalen Nailor",
+          "stat": "receiving_yards",
+          "line": 15.5,
+          "predicted_value": 23.8,
+          "side": "over",
+          "edge": 0.124,
+          "is_value_bet": true,
+          "odds": -113,
+          "sportsbook": "fanduel",
+          "recent_games": [
+            5.0,
+            5.0,
+            81.0,
+            53.0,
+            33.0
+          ]
+        },
+        {
+          "player": "Ian Thomas",
+          "stat": "receiving_yards",
+          "line": 6.5,
+          "predicted_value": 12.4,
+          "side": "over",
+          "edge": 0.089,
+          "is_value_bet": true,
+          "odds": -113,
+          "sportsbook": "fanduel",
+          "recent_games": [
+            0.0,
+            5.0,
+            0.0,
+            4.0,
+            3.0
+          ]
+        },
+        {
+          "player": "Daniel Bellinger",
+          "stat": "receptions",
+          "line": 1.5,
+          "predicted_value": 2.1,
+          "side": "over",
+          "edge": 0.091,
+          "is_value_bet": true,
+          "odds": -130,
+          "sportsbook": "fanduel",
+          "recent_games": [
+            1.0,
+            5.0,
+            3.0,
+            1.0,
+            2.0
+          ]
+        },
+        {
           "player": "Brock Bowers",
           "stat": "receptions",
-          "line": 5.5,
+          "line": 6.5,
           "predicted_value": 5.7,
           "side": "under",
-          "edge": 0.036,
-          "is_value_bet": false,
-          "odds": 124,
+          "edge": 0.16,
+          "is_value_bet": true,
+          "odds": -114,
           "sportsbook": "fanduel",
           "recent_games": [
             3.0,
@@ -4856,21 +274,21 @@
           ]
         },
         {
-          "player": "Michael Mayer",
+          "player": "Calvin Ridley",
           "stat": "receptions",
-          "line": 3.5,
-          "predicted_value": 2.3,
-          "side": "under",
-          "edge": 0.136,
+          "line": 2.5,
+          "predicted_value": 4.2,
+          "side": "over",
+          "edge": 0.411,
           "is_value_bet": true,
-          "odds": -180,
+          "odds": 134,
           "sportsbook": "fanduel",
           "recent_games": [
             7.0,
-            1.0,
-            0.0,
-            1.0,
-            4.0
+            3.0,
+            3.0,
+            5.0,
+            3.0
           ]
         },
         {
@@ -4879,9 +297,9 @@
           "line": 3.5,
           "predicted_value": 2.3,
           "side": "under",
-          "edge": 0.141,
+          "edge": 0.125,
           "is_value_bet": true,
-          "odds": -180,
+          "odds": -194,
           "sportsbook": "fanduel",
           "recent_games": [
             4.0,
@@ -4896,10 +314,10 @@
           "stat": "receptions",
           "line": 2.5,
           "predicted_value": 2.5,
-          "side": "over",
-          "edge": 0.012,
-          "is_value_bet": false,
-          "odds": -106,
+          "side": "under",
+          "edge": 0.053,
+          "is_value_bet": true,
+          "odds": 106,
           "sportsbook": "fanduel",
           "recent_games": [
             2.0,
@@ -4907,6 +325,42 @@
             2.0,
             2.0,
             3.0
+          ]
+        },
+        {
+          "player": "Jalen Nailor",
+          "stat": "receptions",
+          "line": 1.5,
+          "predicted_value": 2.1,
+          "side": "over",
+          "edge": 0.139,
+          "is_value_bet": true,
+          "odds": -108,
+          "sportsbook": "fanduel",
+          "recent_games": [
+            1.0,
+            1.0,
+            5.0,
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "player": "Ian Thomas",
+          "stat": "receptions",
+          "line": 0.5,
+          "predicted_value": 1.3,
+          "side": "over",
+          "edge": 0.019,
+          "is_value_bet": false,
+          "odds": -225,
+          "sportsbook": "fanduel",
+          "recent_games": [
+            0.0,
+            1.0,
+            0.0,
+            2.0,
+            1.0
           ]
         }
       ]
@@ -4916,20 +370,67 @@
       "home_team": "Kansas City Chiefs",
       "away_team": "San Francisco 49ers",
       "commence_time": "2026-12-27T21:25:00.000Z",
-      "predicted_margin": -4.1,
-      "predicted_total": 43.2,
-      "home_win_prob": 0.379,
-      "away_win_prob": 0.621,
-      "spread_line": 3.0,
+      "predicted_margin": -3.2,
+      "predicted_total": 42.3,
+      "home_win_prob": 0.405,
+      "away_win_prob": 0.595,
+      "spread_line": 2.5,
       "total_line": 47.5,
-      "sportsbook": "espnbet",
+      "sportsbook": "bovada",
       "value_bet": null,
       "high_confidence": null,
       "upset_watch": null,
       "scoring_fades": [],
       "injury_report": {
-        "home": [],
-        "away": []
+        "home": [
+          {
+            "player": "Creed Humphrey",
+            "position": "C",
+            "status": "Questionable"
+          },
+          {
+            "player": "Felix Anudike-Uzomah",
+            "position": "DE",
+            "status": "Out"
+          },
+          {
+            "player": "Omarr Norman-Lott",
+            "position": "DT",
+            "status": "Out"
+          }
+        ],
+        "away": [
+          {
+            "player": "Mike Evans",
+            "position": "WR",
+            "status": "Out"
+          },
+          {
+            "player": "Dre Greenlaw",
+            "position": "LB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Deebo Samuel Sr.",
+            "position": "WR",
+            "status": "Out"
+          },
+          {
+            "player": "Deommodore Lenoir",
+            "position": "CB",
+            "status": "Out"
+          },
+          {
+            "player": "Dominick Puni",
+            "position": "G",
+            "status": "Out"
+          },
+          {
+            "player": "Isaac Guerendo",
+            "position": "RB",
+            "status": "Questionable"
+          }
+        ]
       },
       "qb_out": {},
       "suppressed_signals": [],
@@ -4937,12 +438,12 @@
         {
           "player": "Brock Purdy",
           "stat": "passing_yards",
-          "line": 259.5,
+          "line": 255.5,
           "predicted_value": 208.8,
           "side": "under",
-          "edge": 0.216,
+          "edge": 0.201,
           "is_value_bet": true,
-          "odds": -114,
+          "odds": -113,
           "sportsbook": "fanduel",
           "recent_games": [
             94.0,
@@ -4960,7 +461,7 @@
           "side": "under",
           "edge": 0.026,
           "is_value_bet": false,
-          "odds": -114,
+          "odds": -113,
           "sportsbook": "fanduel",
           "recent_games": [
             260.0,
@@ -4973,12 +474,12 @@
         {
           "player": "Brock Purdy",
           "stat": "rushing_yards",
-          "line": 16.5,
+          "line": 17.5,
           "predicted_value": 18.2,
           "side": "over",
-          "edge": 0.024,
+          "edge": 0.01,
           "is_value_bet": false,
-          "odds": -114,
+          "odds": -113,
           "sportsbook": "fanduel",
           "recent_games": [
             4.0,
@@ -4991,12 +492,12 @@
         {
           "player": "Christian McCaffrey",
           "stat": "rushing_yards",
-          "line": 53.5,
+          "line": 58.5,
           "predicted_value": 62.8,
           "side": "over",
-          "edge": 0.127,
+          "edge": 0.059,
           "is_value_bet": true,
-          "odds": -114,
+          "odds": -113,
           "sportsbook": "fanduel",
           "recent_games": [
             80.0,
@@ -5009,12 +510,12 @@
         {
           "player": "Kenneth Walker III",
           "stat": "rushing_yards",
-          "line": 81.5,
+          "line": 76.5,
           "predicted_value": 50.3,
           "side": "under",
-          "edge": 0.362,
+          "edge": 0.32,
           "is_value_bet": true,
-          "odds": -114,
+          "odds": -113,
           "sportsbook": "fanduel",
           "recent_games": [
             21.0,
@@ -5032,7 +533,7 @@
           "side": "over",
           "edge": 0.144,
           "is_value_bet": true,
-          "odds": -114,
+          "odds": -113,
           "sportsbook": "fanduel",
           "recent_games": [
             33.0,
@@ -5045,12 +546,12 @@
         {
           "player": "Christian McCaffrey",
           "stat": "receiving_yards",
-          "line": 38.5,
+          "line": 42.5,
           "predicted_value": 43.1,
           "side": "over",
-          "edge": 0.07,
-          "is_value_bet": true,
-          "odds": -114,
+          "edge": 0.009,
+          "is_value_bet": false,
+          "odds": -113,
           "sportsbook": "fanduel",
           "recent_games": [
             80.0,
@@ -5068,7 +569,7 @@
           "side": "over",
           "edge": 0.004,
           "is_value_bet": false,
-          "odds": -114,
+          "odds": -113,
           "sportsbook": "fanduel",
           "recent_games": [
             10.0,
@@ -5081,12 +582,12 @@
         {
           "player": "Rashee Rice",
           "stat": "receiving_yards",
-          "line": 36.5,
+          "line": 37.5,
           "predicted_value": 59.9,
           "side": "over",
-          "edge": 0.314,
+          "edge": 0.304,
           "is_value_bet": true,
-          "odds": -114,
+          "odds": -113,
           "sportsbook": "fanduel",
           "recent_games": [
             46.0,
@@ -5104,7 +605,7 @@
           "side": "under",
           "edge": 0.081,
           "is_value_bet": true,
-          "odds": -114,
+          "odds": -113,
           "sportsbook": "fanduel",
           "recent_games": [
             30.0,
@@ -5122,7 +623,7 @@
           "side": "over",
           "edge": 0.096,
           "is_value_bet": true,
-          "odds": -114,
+          "odds": -113,
           "sportsbook": "fanduel",
           "recent_games": [
             27.0,
@@ -5140,7 +641,7 @@
           "side": "over",
           "edge": 0.02,
           "is_value_bet": false,
-          "odds": -114,
+          "odds": -113,
           "sportsbook": "fanduel",
           "recent_games": [
             33.0,
@@ -5153,12 +654,12 @@
         {
           "player": "George Kittle",
           "stat": "receiving_yards",
-          "line": 60.5,
+          "line": 68.5,
           "predicted_value": 53.1,
           "side": "under",
-          "edge": 0.111,
+          "edge": 0.222,
           "is_value_bet": true,
-          "odds": -114,
+          "odds": -113,
           "sportsbook": "fanduel",
           "recent_games": [
             151.0,
@@ -5169,32 +670,14 @@
           ]
         },
         {
-          "player": "Mike Evans",
-          "stat": "receiving_yards",
-          "line": 62.5,
-          "predicted_value": 75.0,
-          "side": "over",
-          "edge": 0.184,
-          "is_value_bet": true,
-          "odds": -114,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            159.0,
-            69.0,
-            97.0,
-            89.0,
-            92.0
-          ]
-        },
-        {
           "player": "Xavier Worthy",
           "stat": "receiving_yards",
           "line": 12.5,
           "predicted_value": 62.7,
           "side": "over",
-          "edge": 0.485,
+          "edge": 0.487,
           "is_value_bet": true,
-          "odds": -108,
+          "odds": -106,
           "sportsbook": "fanduel",
           "recent_games": [
             65.0,
@@ -5202,6 +685,78 @@
             45.0,
             85.0,
             157.0
+          ]
+        },
+        {
+          "player": "Kyle Juszczyk",
+          "stat": "receiving_yards",
+          "line": 7.5,
+          "predicted_value": 12.2,
+          "side": "over",
+          "edge": 0.071,
+          "is_value_bet": true,
+          "odds": -113,
+          "sportsbook": "fanduel",
+          "recent_games": [
+            0.0,
+            3.0,
+            20.0,
+            9.0,
+            49.0
+          ]
+        },
+        {
+          "player": "Keenan Allen",
+          "stat": "receiving_yards",
+          "line": 44.5,
+          "predicted_value": 62.5,
+          "side": "over",
+          "edge": 0.254,
+          "is_value_bet": true,
+          "odds": -113,
+          "sportsbook": "fanduel",
+          "recent_games": [
+            30.0,
+            82.0,
+            141.0,
+            25.0,
+            25.0
+          ]
+        },
+        {
+          "player": "Brandin Cooks",
+          "stat": "receiving_yards",
+          "line": 5.5,
+          "predicted_value": 31.6,
+          "side": "over",
+          "edge": 0.373,
+          "is_value_bet": true,
+          "odds": 102,
+          "sportsbook": "fanduel",
+          "recent_games": [
+            3.0,
+            34.0,
+            48.0,
+            52.0,
+            15.0
+          ]
+        },
+        {
+          "player": "Demarcus Robinson",
+          "stat": "receiving_yards",
+          "line": 16.5,
+          "predicted_value": 16.5,
+          "side": "under",
+          "edge": 0.001,
+          "is_value_bet": false,
+          "odds": -113,
+          "sportsbook": "fanduel",
+          "recent_games": [
+            0.0,
+            0.0,
+            72.0,
+            23.0,
+            74.0
           ]
         },
         {
@@ -5228,9 +783,9 @@
           "line": 3.5,
           "predicted_value": 5.1,
           "side": "over",
-          "edge": 0.302,
+          "edge": 0.296,
           "is_value_bet": true,
-          "odds": -114,
+          "odds": -118,
           "sportsbook": "fanduel",
           "recent_games": [
             8.0,
@@ -5264,9 +819,9 @@
           "line": 1.5,
           "predicted_value": 1.7,
           "side": "under",
-          "edge": 0.035,
-          "is_value_bet": false,
-          "odds": 116,
+          "edge": 0.058,
+          "is_value_bet": true,
+          "odds": 128,
           "sportsbook": "fanduel",
           "recent_games": [
             1.0,
@@ -5297,12 +852,12 @@
         {
           "player": "Christian McCaffrey",
           "stat": "receptions",
-          "line": 3.5,
+          "line": 4.5,
           "predicted_value": 4.5,
           "side": "over",
-          "edge": 0.064,
-          "is_value_bet": true,
-          "odds": -205,
+          "edge": 0.018,
+          "is_value_bet": false,
+          "odds": -102,
           "sportsbook": "fanduel",
           "recent_games": [
             8.0,
@@ -5318,9 +873,9 @@
           "line": 5.5,
           "predicted_value": 4.4,
           "side": "under",
-          "edge": 0.196,
+          "edge": 0.23,
           "is_value_bet": true,
-          "odds": -130,
+          "odds": -112,
           "sportsbook": "fanduel",
           "recent_games": [
             6.0,
@@ -5331,32 +886,14 @@
           ]
         },
         {
-          "player": "Mike Evans",
-          "stat": "receptions",
-          "line": 4.5,
-          "predicted_value": 5.7,
-          "side": "over",
-          "edge": 0.28,
-          "is_value_bet": true,
-          "odds": 104,
-          "sportsbook": "fanduel",
-          "recent_games": [
-            9.0,
-            5.0,
-            8.0,
-            9.0,
-            7.0
-          ]
-        },
-        {
           "player": "Xavier Worthy",
           "stat": "receptions",
           "line": 1.5,
           "predicted_value": 5.5,
           "side": "over",
-          "edge": 0.594,
+          "edge": 0.578,
           "is_value_bet": true,
-          "odds": 140,
+          "odds": 130,
           "sportsbook": "fanduel",
           "recent_games": [
             7.0,
@@ -5364,6 +901,60 @@
             5.0,
             6.0,
             8.0
+          ]
+        },
+        {
+          "player": "Kyle Juszczyk",
+          "stat": "receptions",
+          "line": 1.5,
+          "predicted_value": 1.3,
+          "side": "over",
+          "edge": 0.083,
+          "is_value_bet": true,
+          "odds": 152,
+          "sportsbook": "fanduel",
+          "recent_games": [
+            0.0,
+            1.0,
+            1.0,
+            1.0,
+            2.0
+          ]
+        },
+        {
+          "player": "Keenan Allen",
+          "stat": "receptions",
+          "line": 4.5,
+          "predicted_value": 5.3,
+          "side": "over",
+          "edge": 0.199,
+          "is_value_bet": true,
+          "odds": -102,
+          "sportsbook": "fanduel",
+          "recent_games": [
+            3.0,
+            6.0,
+            9.0,
+            5.0,
+            3.0
+          ]
+        },
+        {
+          "player": "Demarcus Robinson",
+          "stat": "receptions",
+          "line": 1.5,
+          "predicted_value": 1.6,
+          "side": "over",
+          "edge": 0.024,
+          "is_value_bet": false,
+          "odds": -114,
+          "sportsbook": "fanduel",
+          "recent_games": [
+            0.0,
+            0.0,
+            3.0,
+            1.0,
+            3.0
           ]
         }
       ]
@@ -5373,24 +964,24 @@
       "home_team": "Dallas Cowboys",
       "away_team": "Jacksonville Jaguars",
       "commence_time": "2026-12-28T01:20:00.000Z",
-      "predicted_margin": -2.4,
-      "predicted_total": 44.6,
-      "home_win_prob": 0.428,
-      "away_win_prob": 0.572,
-      "spread_line": 4.0,
-      "total_line": 55.5,
-      "sportsbook": "espnbet",
+      "predicted_margin": -2.7,
+      "predicted_total": 45.5,
+      "home_win_prob": 0.42,
+      "away_win_prob": 0.58,
+      "spread_line": 3.0,
+      "total_line": 56.5,
+      "sportsbook": "bovada",
       "value_bet": {
         "side": "Dallas Cowboys",
-        "edge": 0.079,
-        "odds": 175
+        "edge": 0.045,
+        "odds": 158
       },
       "high_confidence": null,
       "upset_watch": {
         "underdog": "Dallas Cowboys",
-        "odds": 175,
-        "model_prob": 0.428,
-        "market_prob": 0.349,
+        "odds": 158,
+        "model_prob": 0.42,
+        "market_prob": 0.375,
         "favorite": "Jacksonville Jaguars",
         "underdog_recent_scores": [
           40.0,
@@ -5416,8 +1007,45 @@
         }
       ],
       "injury_report": {
-        "home": [],
-        "away": []
+        "home": [
+          {
+            "player": "Tyler Goodson",
+            "position": "RB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Otito Ogbonnia",
+            "position": "DE",
+            "status": "Questionable"
+          },
+          {
+            "player": "Camden Brown",
+            "position": "WR",
+            "status": "Out"
+          }
+        ],
+        "away": [
+          {
+            "player": "Daniel Faalele",
+            "position": "G",
+            "status": "Questionable"
+          },
+          {
+            "player": "LeQuint Allen Jr.",
+            "position": "RB",
+            "status": "Out"
+          },
+          {
+            "player": "Travis Hunter",
+            "position": "CB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Zach Durfee",
+            "position": "DE",
+            "status": "Out"
+          }
+        ]
       },
       "qb_out": {},
       "suppressed_signals": [],
@@ -5425,12 +1053,12 @@
         {
           "player": "Dak Prescott",
           "stat": "passing_yards",
-          "line": 260.5,
+          "line": 263.5,
           "predicted_value": 255.2,
           "side": "under",
-          "edge": 0.024,
+          "edge": 0.037,
           "is_value_bet": false,
-          "odds": -114,
+          "odds": -113,
           "sportsbook": "fanduel",
           "recent_games": [
             221.0,
@@ -5448,7 +1076,7 @@
           "side": "under",
           "edge": 0.029,
           "is_value_bet": false,
-          "odds": -114,
+          "odds": -113,
           "sportsbook": "fanduel",
           "recent_games": [
             234.0,
@@ -5466,7 +1094,7 @@
           "side": "under",
           "edge": 0.077,
           "is_value_bet": true,
-          "odds": -114,
+          "odds": -113,
           "sportsbook": "fanduel",
           "recent_games": [
             -1.0,
@@ -5484,7 +1112,7 @@
           "side": "over",
           "edge": 0.049,
           "is_value_bet": true,
-          "odds": -114,
+          "odds": -113,
           "sportsbook": "fanduel",
           "recent_games": [
             17.0,
@@ -5497,12 +1125,12 @@
         {
           "player": "Javonte Williams",
           "stat": "rushing_yards",
-          "line": 57.5,
+          "line": 53.5,
           "predicted_value": 17.5,
           "side": "under",
-          "edge": 0.419,
+          "edge": 0.396,
           "is_value_bet": true,
-          "odds": -114,
+          "odds": -113,
           "sportsbook": "fanduel",
           "recent_games": [
             15.0,
@@ -5515,12 +1143,12 @@
         {
           "player": "J.K. Dobbins",
           "stat": "rushing_yards",
-          "line": 29.5,
+          "line": 31.5,
           "predicted_value": 58.5,
           "side": "over",
-          "edge": 0.345,
+          "edge": 0.328,
           "is_value_bet": true,
-          "odds": -114,
+          "odds": -113,
           "sportsbook": "fanduel",
           "recent_games": [
             56.0,
@@ -5531,6 +1159,24 @@
           ]
         },
         {
+          "player": "Chris Rodriguez Jr.",
+          "stat": "rushing_yards",
+          "line": 9.5,
+          "predicted_value": 29.9,
+          "side": "over",
+          "edge": 0.263,
+          "is_value_bet": true,
+          "odds": -113,
+          "sportsbook": "fanduel",
+          "recent_games": [
+            43.0,
+            21.0,
+            29.0,
+            35.0,
+            58.0
+          ]
+        },
+        {
           "player": "CeeDee Lamb",
           "stat": "receiving_yards",
           "line": 85.5,
@@ -5538,7 +1184,7 @@
           "side": "under",
           "edge": 0.165,
           "is_value_bet": true,
-          "odds": -114,
+          "odds": -113,
           "sportsbook": "fanduel",
           "recent_games": [
             67.0,
@@ -5556,7 +1202,7 @@
           "side": "under",
           "edge": 0.268,
           "is_value_bet": true,
-          "odds": -114,
+          "odds": -113,
           "sportsbook": "fanduel",
           "recent_games": [
             48.0,
@@ -5569,12 +1215,12 @@
         {
           "player": "Jakobi Meyers",
           "stat": "receiving_yards",
-          "line": 47.5,
+          "line": 45.5,
           "predicted_value": 62.5,
           "side": "over",
-          "edge": 0.216,
+          "edge": 0.241,
           "is_value_bet": true,
-          "odds": -114,
+          "odds": -113,
           "sportsbook": "fanduel",
           "recent_games": [
             67.0,
@@ -5592,7 +1238,7 @@
           "side": "over",
           "edge": 0.206,
           "is_value_bet": true,
-          "odds": -114,
+          "odds": -113,
           "sportsbook": "fanduel",
           "recent_games": [
             8.0,
@@ -5605,12 +1251,12 @@
         {
           "player": "Parker Washington",
           "stat": "receiving_yards",
-          "line": 73.5,
+          "line": 79.5,
           "predicted_value": 44.3,
           "side": "under",
-          "edge": 0.368,
+          "edge": 0.411,
           "is_value_bet": true,
-          "odds": -114,
+          "odds": -113,
           "sportsbook": "fanduel",
           "recent_games": [
             15.0,
@@ -5623,12 +1269,12 @@
         {
           "player": "Brenton Strange",
           "stat": "receiving_yards",
-          "line": 27.5,
+          "line": 29.5,
           "predicted_value": 27.7,
-          "side": "over",
-          "edge": 0.002,
+          "side": "under",
+          "edge": 0.028,
           "is_value_bet": false,
-          "odds": -114,
+          "odds": -113,
           "sportsbook": "fanduel",
           "recent_games": [
             21.0,
@@ -5646,7 +1292,7 @@
           "side": "over",
           "edge": 0.139,
           "is_value_bet": true,
-          "odds": -114,
+          "odds": -113,
           "sportsbook": "fanduel",
           "recent_games": [
             34.0,
@@ -5664,7 +1310,7 @@
           "side": "under",
           "edge": 0.193,
           "is_value_bet": true,
-          "odds": -114,
+          "odds": -113,
           "sportsbook": "fanduel",
           "recent_games": [
             19.0,
@@ -5682,7 +1328,7 @@
           "side": "over",
           "edge": 0.019,
           "is_value_bet": false,
-          "odds": -114,
+          "odds": -113,
           "sportsbook": "fanduel",
           "recent_games": [
             20.0,
@@ -5698,9 +1344,9 @@
           "line": 2.5,
           "predicted_value": 2.8,
           "side": "over",
-          "edge": 0.064,
-          "is_value_bet": true,
-          "odds": -118,
+          "edge": 0.011,
+          "is_value_bet": false,
+          "odds": -148,
           "sportsbook": "fanduel",
           "recent_games": [
             1.0,
@@ -5716,9 +1362,9 @@
           "line": 6.5,
           "predicted_value": 6.1,
           "side": "under",
-          "edge": 0.123,
+          "edge": 0.164,
           "is_value_bet": true,
-          "odds": 104,
+          "odds": 124,
           "sportsbook": "fanduel",
           "recent_games": [
             10.0,
@@ -5734,9 +1380,9 @@
           "line": 5.5,
           "predicted_value": 4.3,
           "side": "under",
-          "edge": 0.202,
+          "edge": 0.212,
           "is_value_bet": true,
-          "odds": -136,
+          "odds": -130,
           "sportsbook": "fanduel",
           "recent_games": [
             4.0,
@@ -5752,9 +1398,9 @@
           "line": 3.5,
           "predicted_value": 5.0,
           "side": "over",
-          "edge": 0.193,
+          "edge": 0.235,
           "is_value_bet": true,
-          "odds": -174,
+          "odds": -144,
           "sportsbook": "fanduel",
           "recent_games": [
             7.0,
@@ -5767,12 +1413,12 @@
         {
           "player": "Parker Washington",
           "stat": "receptions",
-          "line": 4.5,
+          "line": 5.5,
           "predicted_value": 3.8,
           "side": "under",
-          "edge": 0.203,
+          "edge": 0.244,
           "is_value_bet": true,
-          "odds": 110,
+          "odds": -160,
           "sportsbook": "fanduel",
           "recent_games": [
             2.0,
@@ -5824,9 +1470,9 @@
           "line": 2.5,
           "predicted_value": 3.0,
           "side": "over",
-          "edge": 0.119,
+          "edge": 0.124,
           "is_value_bet": true,
-          "odds": -108,
+          "odds": -106,
           "sportsbook": "fanduel",
           "recent_games": [
             2.0,
@@ -5861,20 +1507,20 @@
       "home_team": "Detroit Lions",
       "away_team": "New York Giants",
       "commence_time": "2026-12-29T01:15:00.000Z",
-      "predicted_margin": -2.2,
-      "predicted_total": 44.6,
-      "home_win_prob": 0.435,
-      "away_win_prob": 0.565,
-      "spread_line": -5.5,
-      "total_line": 50.5,
-      "sportsbook": "espnbet",
+      "predicted_margin": -2.3,
+      "predicted_total": 45.4,
+      "home_win_prob": 0.432,
+      "away_win_prob": 0.568,
+      "spread_line": -6.0,
+      "total_line": 50.0,
+      "sportsbook": "bovada",
       "value_bet": null,
       "high_confidence": null,
       "upset_watch": {
         "underdog": "New York Giants",
-        "odds": 220,
-        "model_prob": 0.565,
-        "market_prob": 0.3,
+        "odds": 225,
+        "model_prob": 0.568,
+        "market_prob": 0.296,
         "favorite": "Detroit Lions",
         "underdog_recent_scores": [
           23.0,
@@ -5895,24 +1541,29 @@
       "injury_report": {
         "home": [
           {
-            "player": "DeAndre Carter",
+            "player": "Amon-Ra St. Brown",
             "position": "WR",
             "status": "Questionable"
           },
           {
             "player": "Isiah Pacheco",
             "position": "RB",
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "player": "Devin Cochran",
             "position": "T",
-            "status": "Out"
+            "status": "Questionable"
+          },
+          {
+            "player": "Trevor Nowaske",
+            "position": "LB",
+            "status": "Questionable"
           },
           {
             "player": "Tyler Lacy",
             "position": "DE",
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "player": "Giovanni Manu",
@@ -5920,19 +1571,9 @@
             "status": "Out"
           },
           {
-            "player": "Sione Vaki",
-            "position": "RB",
-            "status": "Out"
-          },
-          {
             "player": "Thomas Harper",
             "position": "S",
             "status": "Out"
-          },
-          {
-            "player": "Ennis Rakestraw Jr.",
-            "position": "CB",
-            "status": "Questionable"
           },
           {
             "player": "Blake Miller",
@@ -5942,18 +1583,23 @@
         ],
         "away": [
           {
+            "player": "Jon Runyan",
+            "position": "G",
+            "status": "Out"
+          },
+          {
             "player": "Darnell Mooney",
             "position": "WR",
             "status": "Out"
           },
           {
-            "player": "Korie Black",
+            "player": "Paulson Adebo",
             "position": "CB",
-            "status": "Questionable"
+            "status": "Out"
           },
           {
-            "player": "Francis Mauigoa",
-            "position": "T",
+            "player": "Deonte Banks",
+            "position": "CB",
             "status": "Out"
           }
         ]
@@ -5982,10 +1628,10 @@
         {
           "player": "Jared Goff",
           "stat": "rushing_yards",
-          "line": 2.5,
+          "line": 3.5,
           "predicted_value": 7.4,
           "side": "over",
-          "edge": 0.056,
+          "edge": 0.042,
           "is_value_bet": true,
           "odds": -120,
           "sportsbook": "fanduel",
@@ -6000,10 +1646,10 @@
         {
           "player": "Jahmyr Gibbs",
           "stat": "rushing_yards",
-          "line": 109.5,
+          "line": 103.5,
           "predicted_value": 77.7,
           "side": "under",
-          "edge": 0.367,
+          "edge": 0.317,
           "is_value_bet": true,
           "odds": -114,
           "sportsbook": "fanduel",
@@ -6018,10 +1664,10 @@
         {
           "player": "Tyrone Tracy",
           "stat": "rushing_yards",
-          "line": 23.5,
+          "line": 22.5,
           "predicted_value": 45.4,
           "side": "over",
-          "edge": 0.278,
+          "edge": 0.288,
           "is_value_bet": true,
           "odds": -114,
           "sportsbook": "fanduel",
@@ -6054,10 +1700,10 @@
         {
           "player": "Jahmyr Gibbs",
           "stat": "receiving_yards",
-          "line": 36.5,
+          "line": 35.5,
           "predicted_value": 41.2,
           "side": "over",
-          "edge": 0.071,
+          "edge": 0.086,
           "is_value_bet": true,
           "odds": -114,
           "sportsbook": "fanduel",
@@ -6072,11 +1718,11 @@
         {
           "player": "Malik Nabers",
           "stat": "receiving_yards",
-          "line": 64.5,
+          "line": 69.5,
           "predicted_value": 69.5,
           "side": "over",
-          "edge": 0.076,
-          "is_value_bet": true,
+          "edge": 0.0,
+          "is_value_bet": false,
           "odds": -114,
           "sportsbook": "fanduel",
           "recent_games": [
@@ -6108,10 +1754,10 @@
         {
           "player": "Amon-Ra St. Brown",
           "stat": "receiving_yards",
-          "line": 74.5,
+          "line": 72.5,
           "predicted_value": 67.7,
           "side": "under",
-          "edge": 0.102,
+          "edge": 0.072,
           "is_value_bet": true,
           "odds": -114,
           "sportsbook": "fanduel",
@@ -6146,10 +1792,10 @@
           "stat": "receptions",
           "line": 5.5,
           "predicted_value": 5.5,
-          "side": "over",
-          "edge": 0.033,
+          "side": "under",
+          "edge": 0.01,
           "is_value_bet": false,
-          "odds": -104,
+          "odds": -106,
           "sportsbook": "fanduel",
           "recent_games": [
             5.0,
@@ -6200,10 +1846,10 @@
           "stat": "receptions",
           "line": 6.5,
           "predicted_value": 6.5,
-          "side": "under",
-          "edge": 0.004,
-          "is_value_bet": false,
-          "odds": -110,
+          "side": "over",
+          "edge": 0.044,
+          "is_value_bet": true,
+          "odds": 102,
           "sportsbook": "fanduel",
           "recent_games": [
             14.0,
@@ -6220,20 +1866,20 @@
       "home_team": "Cincinnati Bengals",
       "away_team": "Baltimore Ravens",
       "commence_time": "2027-01-01T01:15:00.000Z",
-      "predicted_margin": 7.2,
-      "predicted_total": 44.3,
-      "home_win_prob": 0.703,
-      "away_win_prob": 0.297,
+      "predicted_margin": 0.8,
+      "predicted_total": 46.9,
+      "home_win_prob": 0.523,
+      "away_win_prob": 0.477,
       "spread_line": -7.0,
-      "total_line": 51.5,
+      "total_line": 50.5,
       "sportsbook": "fanduel",
       "value_bet": null,
       "high_confidence": null,
       "upset_watch": {
         "underdog": "Baltimore Ravens",
-        "odds": 250,
-        "model_prob": 0.297,
-        "market_prob": 0.274,
+        "odds": 280,
+        "model_prob": 0.477,
+        "market_prob": 0.253,
         "favorite": "Cincinnati Bengals",
         "underdog_recent_scores": [
           20.0,
@@ -6243,28 +1889,1443 @@
           13.0
         ],
         "favorite_recent_scores": [
-          20.0,
           19.0,
           10.0,
           30.0,
-          20.0
+          20.0,
+          41.0
         ]
       },
       "scoring_fades": [
         {
           "team": "Cincinnati Bengals",
-          "implied_total": 29.2,
-          "recent_avg": 19.8,
+          "implied_total": 28.8,
+          "recent_avg": 24.0,
           "games_used": 5
         }
       ],
       "injury_report": {
-        "home": [],
-        "away": []
+        "home": [
+          {
+            "player": "Jonathan Allen",
+            "position": "DT",
+            "status": "Questionable"
+          },
+          {
+            "player": "Oren Burks",
+            "position": "LB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Kyle Dugger",
+            "position": "S",
+            "status": "Out"
+          },
+          {
+            "player": "Chase Brown",
+            "position": "RB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Swayze Bozeman",
+            "position": "LB",
+            "status": "Out"
+          },
+          {
+            "player": "Cedric Johnson",
+            "position": "DE",
+            "status": "Out"
+          },
+          {
+            "player": "Colbie Young",
+            "position": "WR",
+            "status": "Questionable"
+          }
+        ],
+        "away": [
+          {
+            "player": "Marlon Humphrey",
+            "position": "CB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Jaylinn Hawkins",
+            "position": "S",
+            "status": "Out"
+          },
+          {
+            "player": "Kyle Hamilton",
+            "position": "S",
+            "status": "Questionable"
+          },
+          {
+            "player": "Nate Wiggins",
+            "position": "CB",
+            "status": "Doubtful"
+          },
+          {
+            "player": "Bilhal Kone",
+            "position": "CB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Keondre Jackson",
+            "position": "S",
+            "status": "Questionable"
+          },
+          {
+            "player": "Keyon Martin",
+            "position": "CB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Mike Green",
+            "position": "LB",
+            "status": "Out"
+          }
+        ]
       },
       "qb_out": {},
       "suppressed_signals": [],
       "player_props": []
+    },
+    {
+      "matchup": "Washington Commanders @ Jacksonville Jaguars",
+      "home_team": "Jacksonville Jaguars",
+      "away_team": "Washington Commanders",
+      "commence_time": "2027-01-02T21:30:00.000Z",
+      "predicted_margin": 0.7,
+      "predicted_total": 43.7,
+      "home_win_prob": 0.52,
+      "away_win_prob": 0.48,
+      "spread_line": -7.5,
+      "total_line": 46.5,
+      "sportsbook": "fanduel",
+      "value_bet": null,
+      "high_confidence": null,
+      "upset_watch": {
+        "underdog": "Washington Commanders",
+        "odds": 320,
+        "model_prob": 0.48,
+        "market_prob": 0.229,
+        "favorite": "Jacksonville Jaguars",
+        "underdog_recent_scores": [
+          27.0,
+          20.0,
+          22.0,
+          21.0,
+          17.0
+        ],
+        "favorite_recent_scores": [
+          18.0,
+          37.0,
+          9.0,
+          27.0,
+          16.0
+        ]
+      },
+      "scoring_fades": [
+        {
+          "team": "Jacksonville Jaguars",
+          "implied_total": 27.0,
+          "recent_avg": 21.4,
+          "games_used": 5
+        }
+      ],
+      "injury_report": {
+        "home": [
+          {
+            "player": "Daniel Faalele",
+            "position": "G",
+            "status": "Questionable"
+          },
+          {
+            "player": "LeQuint Allen Jr.",
+            "position": "RB",
+            "status": "Out"
+          },
+          {
+            "player": "Travis Hunter",
+            "position": "CB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Zach Durfee",
+            "position": "DE",
+            "status": "Out"
+          }
+        ],
+        "away": [
+          {
+            "player": "Frankie Luvu",
+            "position": "LB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Charles Omenihu",
+            "position": "DE",
+            "status": "Out"
+          },
+          {
+            "player": "Treylon Burks",
+            "position": "WR",
+            "status": "Out"
+          },
+          {
+            "player": "Quan Martin",
+            "position": "S",
+            "status": "Out"
+          }
+        ]
+      },
+      "qb_out": {},
+      "suppressed_signals": [],
+      "player_props": []
+    },
+    {
+      "matchup": "Kansas City Chiefs @ Los Angeles Chargers",
+      "home_team": "Los Angeles Chargers",
+      "away_team": "Kansas City Chiefs",
+      "commence_time": "2027-01-03T01:00:00.000Z",
+      "predicted_margin": -6.4,
+      "predicted_total": 46.9,
+      "home_win_prob": 0.318,
+      "away_win_prob": 0.682,
+      "spread_line": 8.5,
+      "total_line": 46.5,
+      "sportsbook": "fanduel",
+      "value_bet": {
+        "side": "Los Angeles Chargers",
+        "edge": 0.109,
+        "odds": 360
+      },
+      "high_confidence": null,
+      "upset_watch": {
+        "underdog": "Los Angeles Chargers",
+        "odds": 360,
+        "model_prob": 0.318,
+        "market_prob": 0.209,
+        "favorite": "Kansas City Chiefs",
+        "underdog_recent_scores": [
+          24.0,
+          10.0,
+          12.0,
+          41.0,
+          21.0
+        ],
+        "favorite_recent_scores": [
+          34.0,
+          10.0,
+          17.0,
+          20.0,
+          20.0
+        ]
+      },
+      "scoring_fades": [
+        {
+          "team": "Kansas City Chiefs",
+          "implied_total": 27.5,
+          "recent_avg": 20.2,
+          "games_used": 5
+        }
+      ],
+      "injury_report": {
+        "home": [
+          {
+            "player": "David Njoku",
+            "position": "TE",
+            "status": "Questionable"
+          },
+          {
+            "player": "Daiyan Henley",
+            "position": "LB",
+            "status": "Out"
+          },
+          {
+            "player": "Kimani Vidal",
+            "position": "RB",
+            "status": "Questionable"
+          },
+          {
+            "player": "R.J. Mickens",
+            "position": "S",
+            "status": "Questionable"
+          },
+          {
+            "player": "Tre Harris",
+            "position": "WR",
+            "status": "Out"
+          },
+          {
+            "player": "Isaiah World",
+            "position": "T",
+            "status": "Out"
+          }
+        ],
+        "away": [
+          {
+            "player": "Creed Humphrey",
+            "position": "C",
+            "status": "Questionable"
+          },
+          {
+            "player": "Felix Anudike-Uzomah",
+            "position": "DE",
+            "status": "Out"
+          },
+          {
+            "player": "Omarr Norman-Lott",
+            "position": "DT",
+            "status": "Out"
+          }
+        ]
+      },
+      "qb_out": {},
+      "suppressed_signals": [],
+      "player_props": []
+    },
+    {
+      "matchup": "Buffalo Bills @ Miami Dolphins",
+      "home_team": "Miami Dolphins",
+      "away_team": "Buffalo Bills",
+      "commence_time": "2027-01-03T18:00:00.000Z",
+      "predicted_margin": -2.3,
+      "predicted_total": 44.1,
+      "home_win_prob": 0.432,
+      "away_win_prob": 0.568,
+      "spread_line": 16.5,
+      "total_line": 47.5,
+      "sportsbook": "fanduel",
+      "value_bet": {
+        "side": "Miami Dolphins",
+        "edge": 0.343,
+        "odds": 980
+      },
+      "high_confidence": null,
+      "upset_watch": {
+        "underdog": "Miami Dolphins",
+        "odds": 980,
+        "model_prob": 0.432,
+        "market_prob": 0.089,
+        "favorite": "Buffalo Bills",
+        "underdog_recent_scores": [
+          9.0,
+          12.0,
+          10.0,
+          23.0,
+          7.0
+        ],
+        "favorite_recent_scores": [
+          13.0,
+          24.0,
+          40.0,
+          34.0,
+          24.0
+        ]
+      },
+      "scoring_fades": [
+        {
+          "team": "Miami Dolphins",
+          "implied_total": 15.5,
+          "recent_avg": 12.2,
+          "games_used": 5
+        },
+        {
+          "team": "Buffalo Bills",
+          "implied_total": 32.0,
+          "recent_avg": 27.0,
+          "games_used": 5
+        }
+      ],
+      "injury_report": {
+        "home": [
+          {
+            "player": "Jalen Reagor",
+            "position": "WR",
+            "status": "Out"
+          },
+          {
+            "player": "Zayne Anderson",
+            "position": "S",
+            "status": "Out"
+          },
+          {
+            "player": "Julius Brents",
+            "position": "CB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Jonah Savaiinaea",
+            "position": "G",
+            "status": "Out"
+          },
+          {
+            "player": "Trey Moore",
+            "position": "LB",
+            "status": "Questionable"
+          }
+        ],
+        "away": [
+          {
+            "player": "Greg Gaines",
+            "position": "DT",
+            "status": "Out"
+          },
+          {
+            "player": "Greg Rousseau",
+            "position": "LB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Landon Jackson",
+            "position": "DE",
+            "status": "Out"
+          },
+          {
+            "player": "Keleki Latu",
+            "position": "TE",
+            "status": "Out"
+          },
+          {
+            "player": "Zane Durant",
+            "position": "DE",
+            "status": "Out"
+          }
+        ]
+      },
+      "qb_out": {},
+      "suppressed_signals": [],
+      "player_props": []
+    },
+    {
+      "matchup": "Los Angeles Rams @ Tampa Bay Buccaneers",
+      "home_team": "Tampa Bay Buccaneers",
+      "away_team": "Los Angeles Rams",
+      "commence_time": "2027-01-03T18:00:00.000Z",
+      "predicted_margin": -2.7,
+      "predicted_total": 44.0,
+      "home_win_prob": 0.421,
+      "away_win_prob": 0.579,
+      "spread_line": 4.5,
+      "total_line": 41.5,
+      "sportsbook": "fanduel",
+      "value_bet": {
+        "side": "Tampa Bay Buccaneers",
+        "edge": 0.077,
+        "odds": 180
+      },
+      "high_confidence": null,
+      "upset_watch": {
+        "underdog": "Tampa Bay Buccaneers",
+        "odds": 180,
+        "model_prob": 0.421,
+        "market_prob": 0.344,
+        "favorite": "Los Angeles Rams",
+        "underdog_recent_scores": [
+          21.0,
+          20.0,
+          20.0,
+          33.0,
+          20.0
+        ],
+        "favorite_recent_scores": [
+          26.0,
+          10.0,
+          12.0,
+          30.0,
+          13.0
+        ]
+      },
+      "scoring_fades": [
+        {
+          "team": "Los Angeles Rams",
+          "implied_total": 23.0,
+          "recent_avg": 18.2,
+          "games_used": 5
+        }
+      ],
+      "injury_report": {
+        "home": [
+          {
+            "player": "Alex Anzalone",
+            "position": "LB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Justin Skule",
+            "position": "T",
+            "status": "Questionable"
+          },
+          {
+            "player": "Antoine Winfield Jr.",
+            "position": "S",
+            "status": "Out"
+          },
+          {
+            "player": "Bucky Irving",
+            "position": "RB",
+            "status": "Out"
+          }
+        ],
+        "away": [
+          {
+            "player": "Davante Adams",
+            "position": "WR",
+            "status": "Out"
+          },
+          {
+            "player": "Myles Garrett",
+            "position": "LB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Omar Speights",
+            "position": "LB",
+            "status": "Out"
+          }
+        ]
+      },
+      "qb_out": {},
+      "suppressed_signals": [],
+      "player_props": []
+    },
+    {
+      "matchup": "Indianapolis Colts @ Cleveland Browns",
+      "home_team": "Cleveland Browns",
+      "away_team": "Indianapolis Colts",
+      "commence_time": "2027-01-03T18:00:00.000Z",
+      "predicted_margin": 0.1,
+      "predicted_total": 44.8,
+      "home_win_prob": 0.503,
+      "away_win_prob": 0.497,
+      "spread_line": -6.5,
+      "total_line": 40.5,
+      "sportsbook": "fanduel",
+      "value_bet": null,
+      "high_confidence": null,
+      "upset_watch": {
+        "underdog": "Indianapolis Colts",
+        "odds": 250,
+        "model_prob": 0.497,
+        "market_prob": 0.274,
+        "favorite": "Cleveland Browns",
+        "underdog_recent_scores": [
+          3.0,
+          30.0,
+          27.0,
+          14.0,
+          23.0
+        ],
+        "favorite_recent_scores": [
+          27.0,
+          13.0,
+          27.0,
+          27.0,
+          13.0
+        ]
+      },
+      "scoring_fades": [],
+      "injury_report": {
+        "home": [
+          {
+            "player": "Tytus Howard",
+            "position": "T",
+            "status": "Questionable"
+          },
+          {
+            "player": "Tyson Campbell",
+            "position": "CB",
+            "status": "Out"
+          },
+          {
+            "player": "Mike Hall Jr.",
+            "position": "DT",
+            "status": "Out"
+          }
+        ],
+        "away": [
+          {
+            "player": "Justin Walley",
+            "position": "CB",
+            "status": "Out"
+          }
+        ]
+      },
+      "qb_out": {},
+      "suppressed_signals": [],
+      "player_props": []
+    },
+    {
+      "matchup": "Minnesota Vikings @ New York Jets",
+      "home_team": "New York Jets",
+      "away_team": "Minnesota Vikings",
+      "commence_time": "2027-01-03T18:00:00.000Z",
+      "predicted_margin": -3.6,
+      "predicted_total": 47.0,
+      "home_win_prob": 0.393,
+      "away_win_prob": 0.607,
+      "spread_line": 3.0,
+      "total_line": 41.5,
+      "sportsbook": "fanduel",
+      "value_bet": null,
+      "high_confidence": null,
+      "upset_watch": {
+        "underdog": "New York Jets",
+        "odds": 146,
+        "model_prob": 0.393,
+        "market_prob": 0.39,
+        "favorite": "Minnesota Vikings",
+        "underdog_recent_scores": [
+          12.0,
+          27.0,
+          23.0,
+          22.0,
+          35.0
+        ],
+        "favorite_recent_scores": [
+          28.0,
+          30.0,
+          10.0,
+          24.0,
+          10.0
+        ]
+      },
+      "scoring_fades": [],
+      "injury_report": {
+        "home": [
+          {
+            "player": "Dylan Parham",
+            "position": "G",
+            "status": "Doubtful"
+          },
+          {
+            "player": "Jeremy Ruckert",
+            "position": "TE",
+            "status": "Questionable"
+          },
+          {
+            "player": "Tyler Baron",
+            "position": "DE",
+            "status": "Out"
+          },
+          {
+            "player": "David Bailey",
+            "position": "DE",
+            "status": "Questionable"
+          },
+          {
+            "player": "Anez Cooper",
+            "position": "G",
+            "status": "Out"
+          }
+        ],
+        "away": [
+          {
+            "player": "Kyle Van Noy",
+            "position": "LB",
+            "status": "Out"
+          },
+          {
+            "player": "Josh Oliver",
+            "position": "TE",
+            "status": "Out"
+          },
+          {
+            "player": "James Pierre",
+            "position": "CB",
+            "status": "Questionable"
+          }
+        ]
+      },
+      "qb_out": {},
+      "suppressed_signals": [],
+      "player_props": []
+    },
+    {
+      "matchup": "New Orleans Saints @ Atlanta Falcons",
+      "home_team": "Atlanta Falcons",
+      "away_team": "New Orleans Saints",
+      "commence_time": "2027-01-03T18:00:00.000Z",
+      "predicted_margin": 4.7,
+      "predicted_total": 48.6,
+      "home_win_prob": 0.636,
+      "away_win_prob": 0.364,
+      "spread_line": -1.5,
+      "total_line": 44.5,
+      "sportsbook": "fanduel",
+      "value_bet": {
+        "side": "Atlanta Falcons",
+        "edge": 0.103,
+        "odds": -124
+      },
+      "high_confidence": null,
+      "upset_watch": null,
+      "scoring_fades": [
+        {
+          "team": "Atlanta Falcons",
+          "implied_total": 23.0,
+          "recent_avg": 14.8,
+          "games_used": 5
+        }
+      ],
+      "injury_report": {
+        "home": [
+          {
+            "player": "C.J. Henderson",
+            "position": "CB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Drake London",
+            "position": "WR",
+            "status": "Out"
+          },
+          {
+            "player": "Bijan Robinson",
+            "position": "RB",
+            "status": "Out"
+          },
+          {
+            "player": "Billy Bowman Jr.",
+            "position": "CB",
+            "status": "Out"
+          }
+        ],
+        "away": [
+          {
+            "player": "Anfernee Jennings",
+            "position": "LB",
+            "status": "Out"
+          },
+          {
+            "player": "Martin Emerson",
+            "position": "CB",
+            "status": "Out"
+          },
+          {
+            "player": "Vernon Broughton",
+            "position": "DT",
+            "status": "Questionable"
+          },
+          {
+            "player": "Tyler Shough",
+            "position": "QB",
+            "status": "Out"
+          },
+          {
+            "player": "Barion Brown",
+            "position": "WR",
+            "status": "Out"
+          }
+        ]
+      },
+      "qb_out": {
+        "New Orleans Saints": [
+          "Tyler Shough"
+        ]
+      },
+      "suppressed_signals": [],
+      "player_props": []
+    },
+    {
+      "matchup": "Seattle Seahawks @ Carolina Panthers",
+      "home_team": "Carolina Panthers",
+      "away_team": "Seattle Seahawks",
+      "commence_time": "2027-01-03T18:00:00.000Z",
+      "predicted_margin": -3.6,
+      "predicted_total": 45.2,
+      "home_win_prob": 0.395,
+      "away_win_prob": 0.605,
+      "spread_line": 3.5,
+      "total_line": 45.5,
+      "sportsbook": "fanduel",
+      "value_bet": null,
+      "high_confidence": null,
+      "upset_watch": {
+        "underdog": "Carolina Panthers",
+        "odds": 162,
+        "model_prob": 0.395,
+        "market_prob": 0.366,
+        "favorite": "Seattle Seahawks",
+        "underdog_recent_scores": [
+          35.0,
+          38.0,
+          17.0,
+          52.0,
+          45.0
+        ],
+        "favorite_recent_scores": [
+          17.0,
+          36.0,
+          38.0,
+          25.0,
+          20.0
+        ]
+      },
+      "scoring_fades": [],
+      "injury_report": {
+        "home": [
+          {
+            "player": "Darren Waller",
+            "position": "TE",
+            "status": "Doubtful"
+          },
+          {
+            "player": "Jaycee Horn",
+            "position": "CB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Patrick Jones II",
+            "position": "LB",
+            "status": "Out"
+          },
+          {
+            "player": "Ikem Ekwonu",
+            "position": "T",
+            "status": "Questionable"
+          },
+          {
+            "player": "Jalen Coker",
+            "position": "WR",
+            "status": "Questionable"
+          }
+        ],
+        "away": [
+          {
+            "player": "Josh Jobe",
+            "position": "CB",
+            "status": "Out"
+          },
+          {
+            "player": "Irvin Charles",
+            "position": "WR",
+            "status": "Questionable"
+          },
+          {
+            "player": "Zach Charbonnet",
+            "position": "RB",
+            "status": "Out"
+          },
+          {
+            "player": "Julian Neal",
+            "position": "CB",
+            "status": "Out"
+          }
+        ]
+      },
+      "qb_out": {},
+      "suppressed_signals": [],
+      "player_props": []
+    },
+    {
+      "matchup": "New York Giants @ Dallas Cowboys",
+      "home_team": "Dallas Cowboys",
+      "away_team": "New York Giants",
+      "commence_time": "2027-01-03T18:00:00.000Z",
+      "predicted_margin": 4.4,
+      "predicted_total": 45.5,
+      "home_win_prob": 0.629,
+      "away_win_prob": 0.371,
+      "spread_line": -2.5,
+      "total_line": 52.5,
+      "sportsbook": "fanduel",
+      "value_bet": {
+        "side": "Dallas Cowboys",
+        "edge": 0.092,
+        "odds": -126
+      },
+      "high_confidence": null,
+      "upset_watch": null,
+      "scoring_fades": [],
+      "injury_report": {
+        "home": [
+          {
+            "player": "Tyler Goodson",
+            "position": "RB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Otito Ogbonnia",
+            "position": "DE",
+            "status": "Questionable"
+          },
+          {
+            "player": "Camden Brown",
+            "position": "WR",
+            "status": "Out"
+          }
+        ],
+        "away": [
+          {
+            "player": "Jon Runyan",
+            "position": "G",
+            "status": "Out"
+          },
+          {
+            "player": "Darnell Mooney",
+            "position": "WR",
+            "status": "Out"
+          },
+          {
+            "player": "Paulson Adebo",
+            "position": "CB",
+            "status": "Out"
+          },
+          {
+            "player": "Deonte Banks",
+            "position": "CB",
+            "status": "Out"
+          }
+        ]
+      },
+      "qb_out": {},
+      "suppressed_signals": [],
+      "player_props": []
+    },
+    {
+      "matchup": "Pittsburgh Steelers @ Tennessee Titans",
+      "home_team": "Tennessee Titans",
+      "away_team": "Pittsburgh Steelers",
+      "commence_time": "2027-01-03T18:00:00.000Z",
+      "predicted_margin": 4.9,
+      "predicted_total": 46.9,
+      "home_win_prob": 0.642,
+      "away_win_prob": 0.358,
+      "spread_line": 1.5,
+      "total_line": 40.5,
+      "sportsbook": "fanduel",
+      "value_bet": {
+        "side": "Tennessee Titans",
+        "edge": 0.179,
+        "odds": 108
+      },
+      "high_confidence": null,
+      "upset_watch": null,
+      "scoring_fades": [
+        {
+          "team": "Pittsburgh Steelers",
+          "implied_total": 21.0,
+          "recent_avg": 15.6,
+          "games_used": 5
+        }
+      ],
+      "injury_report": {
+        "home": [
+          {
+            "player": "John Franklin-Myers",
+            "position": "DE",
+            "status": "Out"
+          },
+          {
+            "player": "Tommy Townsend",
+            "position": "P",
+            "status": "Questionable"
+          },
+          {
+            "player": "Truman Jones",
+            "position": "DE",
+            "status": "Out"
+          },
+          {
+            "player": "James Williams",
+            "position": "LB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Carnell Tate",
+            "position": "WR",
+            "status": "Out"
+          }
+        ],
+        "away": [
+          {
+            "player": "Mason Rudolph",
+            "position": "QB",
+            "status": "Out"
+          },
+          {
+            "player": "Sean Murphy-Bunting",
+            "position": "CB",
+            "status": "Out"
+          },
+          {
+            "player": "Pat Freiermuth",
+            "position": "TE",
+            "status": "Out"
+          },
+          {
+            "player": "Mason McCormick",
+            "position": "G",
+            "status": "Out"
+          },
+          {
+            "player": "Donte Kent",
+            "position": "CB",
+            "status": "Out"
+          }
+        ]
+      },
+      "qb_out": {
+        "Pittsburgh Steelers": [
+          "Mason Rudolph"
+        ]
+      },
+      "suppressed_signals": [],
+      "player_props": []
+    },
+    {
+      "matchup": "Las Vegas Raiders @ Arizona Cardinals",
+      "home_team": "Arizona Cardinals",
+      "away_team": "Las Vegas Raiders",
+      "commence_time": "2027-01-03T21:05:00.000Z",
+      "predicted_margin": 0.1,
+      "predicted_total": 45.3,
+      "home_win_prob": 0.503,
+      "away_win_prob": 0.497,
+      "spread_line": 3.5,
+      "total_line": 45.5,
+      "sportsbook": "fanduel",
+      "value_bet": null,
+      "high_confidence": null,
+      "upset_watch": null,
+      "scoring_fades": [
+        {
+          "team": "Arizona Cardinals",
+          "implied_total": 21.0,
+          "recent_avg": 16.6,
+          "games_used": 5
+        },
+        {
+          "team": "Las Vegas Raiders",
+          "implied_total": 24.5,
+          "recent_avg": 20.2,
+          "games_used": 5
+        }
+      ],
+      "injury_report": {
+        "home": [
+          {
+            "player": "Andrew Wingard",
+            "position": "S",
+            "status": "Questionable"
+          },
+          {
+            "player": "Kedon Slovis",
+            "position": "QB",
+            "status": "Out"
+          },
+          {
+            "player": "Ke'Shawn Williams",
+            "position": "WR",
+            "status": "Questionable"
+          },
+          {
+            "player": "Karson Sharar",
+            "position": "LB",
+            "status": "Out"
+          },
+          {
+            "player": "Wydett Williams Jr.",
+            "position": "S",
+            "status": "Questionable"
+          }
+        ],
+        "away": [
+          {
+            "player": "Maxx Crosby",
+            "position": "DE",
+            "status": "Questionable"
+          },
+          {
+            "player": "Jeremy Chinn",
+            "position": "S",
+            "status": "Out"
+          },
+          {
+            "player": "Michael Mayer",
+            "position": "TE",
+            "status": "Out"
+          }
+        ]
+      },
+      "qb_out": {
+        "Arizona Cardinals": [
+          "Kedon Slovis"
+        ]
+      },
+      "suppressed_signals": [
+        "value bet on Arizona Cardinals (QB out: Kedon Slovis)",
+        "upset watch on Arizona Cardinals (QB out: Kedon Slovis)"
+      ],
+      "player_props": []
+    },
+    {
+      "matchup": "Philadelphia Eagles @ San Francisco 49ers",
+      "home_team": "San Francisco 49ers",
+      "away_team": "Philadelphia Eagles",
+      "commence_time": "2027-01-03T21:25:00.000Z",
+      "predicted_margin": 0.2,
+      "predicted_total": 48.7,
+      "home_win_prob": 0.507,
+      "away_win_prob": 0.493,
+      "spread_line": -17.5,
+      "total_line": 45.5,
+      "sportsbook": "fanduel",
+      "value_bet": null,
+      "high_confidence": null,
+      "upset_watch": null,
+      "scoring_fades": [],
+      "injury_report": {
+        "home": [
+          {
+            "player": "Mike Evans",
+            "position": "WR",
+            "status": "Out"
+          },
+          {
+            "player": "Dre Greenlaw",
+            "position": "LB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Deebo Samuel Sr.",
+            "position": "WR",
+            "status": "Out"
+          },
+          {
+            "player": "Deommodore Lenoir",
+            "position": "CB",
+            "status": "Out"
+          },
+          {
+            "player": "Dominick Puni",
+            "position": "G",
+            "status": "Out"
+          },
+          {
+            "player": "Isaac Guerendo",
+            "position": "RB",
+            "status": "Questionable"
+          }
+        ],
+        "away": [
+          {
+            "player": "Jonathan Jones",
+            "position": "CB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Saquon Barkley",
+            "position": "RB",
+            "status": "Out"
+          },
+          {
+            "player": "Riq Woolen",
+            "position": "CB",
+            "status": "Out"
+          },
+          {
+            "player": "Jalen Carter",
+            "position": "DT",
+            "status": "Questionable"
+          },
+          {
+            "player": "Byron Young",
+            "position": "DT",
+            "status": "Out"
+          },
+          {
+            "player": "Kelee Ringo",
+            "position": "CB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Joe Milton III",
+            "position": "QB",
+            "status": "Out"
+          },
+          {
+            "player": "Will Shipley",
+            "position": "RB",
+            "status": "Out"
+          },
+          {
+            "player": "Darius Cooper",
+            "position": "WR",
+            "status": "Out"
+          }
+        ]
+      },
+      "qb_out": {
+        "Philadelphia Eagles": [
+          "Joe Milton III"
+        ]
+      },
+      "suppressed_signals": [
+        "upset watch on Philadelphia Eagles (QB out: Joe Milton III)"
+      ],
+      "player_props": []
+    },
+    {
+      "matchup": "Detroit Lions @ Chicago Bears",
+      "home_team": "Chicago Bears",
+      "away_team": "Detroit Lions",
+      "commence_time": "2027-01-03T21:25:00.000Z",
+      "predicted_margin": -1.9,
+      "predicted_total": 44.9,
+      "home_win_prob": 0.444,
+      "away_win_prob": 0.556,
+      "spread_line": -3.5,
+      "total_line": 51.5,
+      "sportsbook": "fanduel",
+      "value_bet": null,
+      "high_confidence": null,
+      "upset_watch": {
+        "underdog": "Detroit Lions",
+        "odds": 168,
+        "model_prob": 0.556,
+        "market_prob": 0.359,
+        "favorite": "Chicago Bears",
+        "underdog_recent_scores": [
+          31.0,
+          35.0,
+          20.0,
+          31.0,
+          27.0
+        ],
+        "favorite_recent_scores": [
+          39.0,
+          27.0,
+          29.0,
+          28.0,
+          21.0
+        ]
+      },
+      "scoring_fades": [],
+      "injury_report": {
+        "home": [
+          {
+            "player": "Buddy Johnson",
+            "position": "LB",
+            "status": "Out"
+          },
+          {
+            "player": "Elijah Hicks",
+            "position": "S",
+            "status": "Out"
+          },
+          {
+            "player": "Kyler Gordon",
+            "position": "CB",
+            "status": "Out"
+          },
+          {
+            "player": "Coby Bryant",
+            "position": "S",
+            "status": "Questionable"
+          },
+          {
+            "player": "Zavier Scott",
+            "position": "RB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Clark Phillips III",
+            "position": "CB",
+            "status": "Out"
+          },
+          {
+            "player": "Dillon Thieneman",
+            "position": "S",
+            "status": "Questionable"
+          }
+        ],
+        "away": [
+          {
+            "player": "Amon-Ra St. Brown",
+            "position": "WR",
+            "status": "Questionable"
+          },
+          {
+            "player": "Isiah Pacheco",
+            "position": "RB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Devin Cochran",
+            "position": "T",
+            "status": "Questionable"
+          },
+          {
+            "player": "Trevor Nowaske",
+            "position": "LB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Tyler Lacy",
+            "position": "DE",
+            "status": "Questionable"
+          },
+          {
+            "player": "Giovanni Manu",
+            "position": "T",
+            "status": "Out"
+          },
+          {
+            "player": "Thomas Harper",
+            "position": "S",
+            "status": "Out"
+          },
+          {
+            "player": "Blake Miller",
+            "position": "T",
+            "status": "Out"
+          }
+        ]
+      },
+      "qb_out": {},
+      "suppressed_signals": [],
+      "player_props": []
+    },
+    {
+      "matchup": "Denver Broncos @ New England Patriots",
+      "home_team": "New England Patriots",
+      "away_team": "Denver Broncos",
+      "commence_time": "2027-01-04T01:20:00.000Z",
+      "predicted_margin": 1.6,
+      "predicted_total": 43.1,
+      "home_win_prob": 0.547,
+      "away_win_prob": 0.453,
+      "spread_line": 3.0,
+      "total_line": 39.5,
+      "sportsbook": "fanduel",
+      "value_bet": null,
+      "high_confidence": null,
+      "upset_watch": null,
+      "scoring_fades": [],
+      "injury_report": {
+        "home": [
+          {
+            "player": "Reggie Gilliam",
+            "position": "FB",
+            "status": "Out"
+          },
+          {
+            "player": "Rhamondre Stevenson",
+            "position": "RB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Tommy DeVito",
+            "position": "QB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Christian Gonzalez",
+            "position": "CB",
+            "status": "Questionable"
+          },
+          {
+            "player": "Drake Maye",
+            "position": "QB",
+            "status": "Out"
+          },
+          {
+            "player": "TreVeyon Henderson",
+            "position": "RB",
+            "status": "Out"
+          }
+        ],
+        "away": [
+          {
+            "player": "Alex Singleton",
+            "position": "LB",
+            "status": "Out"
+          },
+          {
+            "player": "Mike McGlinchey",
+            "position": "T",
+            "status": "Questionable"
+          },
+          {
+            "player": "Malcolm Roach",
+            "position": "DT",
+            "status": "Questionable"
+          },
+          {
+            "player": "Jonathon Cooper",
+            "position": "LB",
+            "status": "Out"
+          }
+        ]
+      },
+      "qb_out": {
+        "New England Patriots": [
+          "Drake Maye"
+        ]
+      },
+      "suppressed_signals": [
+        "value bet on New England Patriots (QB out: Drake Maye)",
+        "upset watch on New England Patriots (QB out: Drake Maye)"
+      ],
+      "player_props": []
+    },
+    {
+      "matchup": "Tampa Bay Buccaneers @ Atlanta Falcons",
+      "home_team": "Atlanta Falcons",
+      "away_team": "Tampa Bay Buccaneers",
+      "commence_time": "2026-12-27T00:00:00",
+      "week": 16,
+      "odds_pending": true
+    },
+    {
+      "matchup": "Cleveland Browns @ Baltimore Ravens",
+      "home_team": "Baltimore Ravens",
+      "away_team": "Cleveland Browns",
+      "commence_time": "2026-12-27T00:00:00",
+      "week": 16,
+      "odds_pending": true
+    },
+    {
+      "matchup": "Los Angeles Chargers @ Miami Dolphins",
+      "home_team": "Miami Dolphins",
+      "away_team": "Los Angeles Chargers",
+      "commence_time": "2026-12-27T00:00:00",
+      "week": 16,
+      "odds_pending": true
+    },
+    {
+      "matchup": "Arizona Cardinals @ New Orleans Saints",
+      "home_team": "New Orleans Saints",
+      "away_team": "Arizona Cardinals",
+      "commence_time": "2026-12-27T00:00:00",
+      "week": 16,
+      "odds_pending": true
+    },
+    {
+      "matchup": "New England Patriots @ New York Jets",
+      "home_team": "New York Jets",
+      "away_team": "New England Patriots",
+      "commence_time": "2026-12-27T00:00:00",
+      "week": 16,
+      "odds_pending": true
+    },
+    {
+      "matchup": "Carolina Panthers @ Pittsburgh Steelers",
+      "home_team": "Pittsburgh Steelers",
+      "away_team": "Carolina Panthers",
+      "commence_time": "2026-12-27T00:00:00",
+      "week": 16,
+      "odds_pending": true
+    },
+    {
+      "matchup": "Houston Texans @ Green Bay Packers",
+      "home_team": "Green Bay Packers",
+      "away_team": "Houston Texans",
+      "commence_time": "2027-01-04T00:00:00",
+      "week": 17,
+      "odds_pending": true
     }
   ],
   "errors": []
